@@ -1,105 +1,383 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>SafeTin 服务条款 | SafeTin Terms of Service</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>SafeTin Terms of Service</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
-    h1 { font-size: 1.8rem; margin: 1.5rem 0 1rem; color: #1d1d1f; text-align: center; font-weight: 600; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; max-width: 800px; margin: 0 auto; padding: 1.5rem 1.5rem 2rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
+    h1 { font-size: 1.8rem; margin: 1rem 0 1rem; color: #1d1d1f; text-align: center; font-weight: 600; }
     h2 { font-size: 1.5rem; margin: 1.5rem 0 0.8rem; color: #1d1d1f; text-align: center; font-weight: 500; }
-    h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; color: #1d1d1f; border-left: 3px solid #007aff; padding-left: 0.8rem; font-weight: 600; }
-    h4 { font-size: 1.1rem; margin: 0 0 0.8rem; color: #6e6e73; font-weight: normal; }
+    h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; color: #1d1d1f; border-inline-start: 3px solid #007aff; padding-inline-start: 0.8rem; font-weight: 600; }
     p { margin: 0.8rem 0; font-size: 1rem; }
-    ul { padding-left: 1.8rem; margin: 0.8rem 0; list-style: disc; }
+    ul { padding-inline-start: 1.8rem; margin: 0.8rem 0; list-style: disc; }
     li { margin: 0.6rem 0; font-size: 1rem; }
+    a { color: #007aff; }
+    .langs { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; justify-content: center; margin: 0 0 1rem; padding: 0 0 0.9rem; border-bottom: 1px solid #e6e6e6; }
+    .langs a { font-size: 0.92rem; text-decoration: none; }
+    .langs a[aria-current="true"] { font-weight: 600; text-decoration: underline; }
+    .page[hidden] { display: none; }
+    .intro { text-align: center; color: #6e6e73; }
+    .links { margin: 2rem 0; text-align: center; }
+    .links a { display: inline-block; margin: 0.3rem 0.8rem; text-decoration: none; }
     .contact { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e6e6e6; }
     .footer { font-size: 0.9rem; color: #6e6e73; text-align: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e6e6e6; }
     strong { color: #1d1d1f; font-weight: 600; }
     @media (prefers-color-scheme: dark) {
       body { color: #f5f5f7; background-color: #1d1d1f; }
-      h1, h2, h3, strong { color: #f5f5f7; }
-      h4, .footer { color: #a1a1a6; }
-      .contact, .footer { border-color: #38383a; }
+      h1, h3, strong { color: #f5f5f7; }
+      .intro, .footer { color: #a1a1a6; }
+      .contact, .footer, .langs { border-color: #38383a; }
+      a { color: #0a84ff; }
     }
   </style>
 </head>
-
 <body>
-  <h1>SafeTin 服务条款</h1>
-  <h2>SafeTin Terms of Service</h2>
-
-  <p><strong>生效日期：</strong>2026年12月18日</p>
-  <p><strong>Effective Date:</strong> December 18, 2026</p>
-
-  <p>本服务条款适用于 SafeTin（以下简称「本应用」），由 PureLifeLab 开发并维护。使用本应用即表示你已阅读并同意本条款；如不同意，请停止使用并卸载本应用。</p>
-  <p>These Terms of Service apply to SafeTin (hereinafter referred to as "the App"), developed and maintained by PureLifeLab. By using the App, you acknowledge that you have read and agree to these Terms; if you do not agree, please stop using and uninstall the App.</p>
-
-  <h3>1. 许可</h3>
-  <h4>1. License</h4>
-  <p>PureLifeLab 授予你一项个人的、非独占的、不可转让的有限许可，允许你在自己拥有或控制的 Apple 设备上，按照 App Store 服务条款及 Apple 标准最终用户许可协议（Standard EULA）使用本应用。</p>
-  <p>PureLifeLab grants you a personal, non-exclusive, non-transferable, limited license to use the App on Apple devices you own or control, in accordance with the App Store Terms of Service and Apple's Standard End User License Agreement (Standard EULA).</p>
-
-  <h3>2. 你的内容与责任</h3>
-  <h4>2. Your Content and Responsibilities</h4>
-  <ul>
-    <li>你导入或创建的照片、视频、文档和笔记仅保存在你的设备本地，你对其合法性及使用行为自行负责。</li>
-    <li>Photos, videos, documents and notes that you import or create are stored only locally on your device; you are solely responsible for their legality and for how you use them.</li>
-
-    <li>请务必牢记你的 6 位数字密码。出于隐私保护，本应用不保存也无法找回密码或密钥；忘记密码、卸载本应用、重置或删除文件后，相应数据将永久丢失且无法恢复。</li>
-    <li>Please remember your 6-digit PIN. For your privacy, the App does not store your PIN or keys and cannot recover them. If you forget your PIN, uninstall the App, reset it or delete items, the corresponding data is permanently lost and cannot be recovered.</li>
-  </ul>
-
-  <h3>3. 使用限制</h3>
-  <h4>3. Acceptable Use</h4>
-  <ul>
-    <li>你不得将本应用用于任何违法违规目的，不得存储或传播你无权保存的内容。</li>
-    <li>You must not use the App for any unlawful purpose or to store or distribute content you do not have the right to keep.</li>
-
-    <li>除法律明确允许的情形外，你不得对本应用进行反向工程、反编译、修改或再分发。</li>
-    <li>Except as expressly permitted by law, you must not reverse engineer, decompile, modify or redistribute the App.</li>
-  </ul>
-
-  <h3>4. 免责声明</h3>
-  <h4>4. Disclaimer</h4>
-  <p>本应用按「现状」和「现有」基础提供。在适用法律允许的最大范围内，我们不保证本应用运行完全无中断或无错误；我们会采取合理的技术措施保护你的数据，但无法保证在任何情况下都绝对安全。请自行妥善备份重要文件。</p>
-  <p>The App is provided on an "as is" and "as available" basis. To the maximum extent permitted by applicable law, we do not warrant that the App will be uninterrupted or error-free. We take reasonable technical measures to protect your data but cannot guarantee absolute security in all circumstances. Please keep your own backups of important files.</p>
-
-  <h3>5. 责任限制</h3>
-  <h4>5. Limitation of Liability</h4>
-  <p>在适用法律允许的最大范围内，对于因使用或无法使用本应用而产生的任何间接、附带、特殊或后果性损失（包括但不限于数据丢失、利润损失），PureLifeLab 不承担责任。本条款不排除或限制依法不可排除或限制的责任。</p>
-  <p>To the maximum extent permitted by applicable law, PureLifeLab shall not be liable for any indirect, incidental, special or consequential damages (including but not limited to loss of data or loss of profits) arising out of or in connection with the use of or inability to use the App. Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law.</p>
-
-  <h3>6. 与 Apple 相关的条款</h3>
-  <h4>6. Apple-Specific Terms</h4>
-  <ul>
-    <li>本条款仅存在于你与 PureLifeLab 之间，与 Apple Inc. 无关。Apple 不承担为本应用提供维护或支持服务的任何义务。</li>
-    <li>These Terms are solely between you and PureLifeLab, and not with Apple Inc. Apple has no obligation whatsoever to furnish any maintenance or support services with respect to the App.</li>
-
-    <li>如本应用未能符合任何适用的保证，你可以通知 Apple，Apple 将（如适用）退还本应用的购买价款（本应用目前免费提供）；在适用法律允许的最大范围内，Apple 不就本应用承担其他任何保证义务。</li>
-    <li>In the event of any failure of the App to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) for the App (the App is currently provided free of charge); to the maximum extent permitted by applicable law, Apple will have no other warranty obligation whatsoever with respect to the App.</li>
-
-    <li>Apple Inc. 及其子公司是本条款的第三方受益人，并有权作为第三方受益人执行本条款。</li>
-    <li>Apple Inc. and its subsidiaries are third-party beneficiaries of these Terms and have the right to enforce these Terms as third-party beneficiaries.</li>
-  </ul>
-
-  <h3>7. 条款变更</h3>
-  <h4>7. Changes to These Terms</h4>
-  <p>我们可能根据产品迭代或法规要求更新本条款。如有更新，我们会在本页面公布新版本并更新生效日期；更新后继续使用本应用即视为你同意更新后的条款。</p>
-  <p>We may update these Terms due to product updates or regulatory requirements. When updated, the new version will be posted on this page with a revised effective date; your continued use of the App after the update constitutes acceptance of the revised Terms.</p>
-
-  <h3>8. 联系我们</h3>
-  <h4>8. Contact Us</h4>
-
-  <div class="contact">
-    <p><strong>邮箱：</strong>675950500@qq.com</p>
-    <p><strong>Email:</strong> 675950500@qq.com</p>
+  <nav class="langs" aria-label="Language">
+    <a href="?lang=zh-Hans" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+    <a href="?lang=en" data-lang="en" hreflang="en" lang="en">English</a>
+    <a href="?lang=de" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+    <a href="?lang=fr" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+    <a href="?lang=es" data-lang="es" hreflang="es" lang="es">Español</a>
+    <a href="?lang=ja" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+    <a href="?lang=ko" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+    <a href="?lang=pt-BR" data-lang="pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+    <a href="?lang=ar" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+  <article class="page" id="terms-zh-Hans" data-lang="zh-Hans" lang="zh-Hans" data-title="SafeTin 服务条款">
+    <h1>SafeTin 服务条款</h1>
+    <p>生效日期：2026年12月18日</p>
+    <p>本服务条款适用于 SafeTin（以下简称「本应用」），由 PureLifeLab 开发并维护。使用本应用即表示你已阅读并同意本条款；如不同意，请停止使用并卸载本应用。</p>
+    <h3>1. 许可</h3>
+    <p>PureLifeLab 授予你一项个人的、非独占的、不可转让的有限许可，允许你在自己拥有或控制的 Apple 设备上，按照 App Store 服务条款及 Apple 标准最终用户许可协议（Standard EULA）使用本应用。</p>
+    <h3>2. 你的内容与责任</h3>
+    <ul>
+      <li>你导入或创建的照片、视频、文档和笔记仅保存在你的设备本地，你对其合法性及使用行为自行负责。</li>
+      <li>请务必牢记你的 6 位数字密码。出于隐私保护，本应用不保存也无法找回密码或密钥；忘记密码、卸载本应用、重置或删除文件后，相应数据将永久丢失且无法恢复。</li>
+    </ul>
+    <h3>3. 使用限制</h3>
+    <ul>
+      <li>你不得将本应用用于任何违法违规目的，不得存储或传播你无权保存的内容。</li>
+      <li>除法律明确允许的情形外，你不得对本应用进行反向工程、反编译、修改或再分发。</li>
+    </ul>
+    <h3>4. 免责声明</h3>
+    <p>本应用按「现状」和「现有」基础提供。在适用法律允许的最大范围内，我们不保证本应用运行完全无中断或无错误；我们会采取合理的技术措施保护你的数据，但无法保证在任何情况下都绝对安全。请自行妥善备份重要文件。</p>
+    <h3>5. 责任限制</h3>
+    <p>在适用法律允许的最大范围内，对于因使用或无法使用本应用而产生的任何间接、附带、特殊或后果性损失（包括但不限于数据丢失、利润损失），PureLifeLab 不承担责任。本条款不排除或限制依法不可排除或限制的责任。</p>
+    <h3>6. 与 Apple 相关的条款</h3>
+    <ul>
+      <li>本条款仅存在于你与 PureLifeLab 之间，与 Apple Inc. 无关。Apple 不承担为本应用提供维护或支持服务的任何义务。</li>
+      <li>如本应用未能符合任何适用的保证，你可以通知 Apple，Apple 将（如适用）退还本应用的购买价款（本应用目前免费提供）；在适用法律允许的最大范围内，Apple 不就本应用承担其他任何保证义务。</li>
+      <li>Apple Inc. 及其子公司是本条款的第三方受益人，并有权作为第三方受益人执行本条款。</li>
+    </ul>
+    <h3>7. 条款变更</h3>
+    <p>我们可能根据产品迭代或法规要求更新本条款。如有更新，我们会在本页面公布新版本并更新生效日期；更新后继续使用本应用即视为你同意更新后的条款。</p>
+    <h3>8. 联系我们</h3>
+    <p>邮箱：675950500@qq.com</p>
     <p>如对本条款有任何疑问，可通过上述邮箱联系我们。</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-en" data-lang="en" lang="en" data-title="SafeTin Terms of Service">
+    <h1>SafeTin Terms of Service</h1>
+    <p><strong>Effective Date:</strong> December 18, 2026</p>
+    <p>These Terms of Service apply to SafeTin (hereinafter referred to as "the App"), developed and maintained by PureLifeLab. By using the App, you acknowledge that you have read and agree to these Terms; if you do not agree, please stop using and uninstall the App.</p>
+    <h3>1. License</h3>
+    <p>PureLifeLab grants you a personal, non-exclusive, non-transferable, limited license to use the App on Apple devices you own or control, in accordance with the App Store Terms of Service and Apple's Standard End User License Agreement (Standard EULA).</p>
+    <h3>2. Your Content and Responsibilities</h3>
+    <ul>
+      <li>Photos, videos, documents and notes that you import or create are stored only locally on your device; you are solely responsible for their legality and for how you use them.</li>
+      <li>Please remember your 6-digit PIN. For your privacy, the App does not store your PIN or keys and cannot recover them. If you forget your PIN, uninstall the App, reset it or delete items, the corresponding data is permanently lost and cannot be recovered.</li>
+    </ul>
+    <h3>3. Acceptable Use</h3>
+    <ul>
+      <li>You must not use the App for any unlawful purpose or to store or distribute content you do not have the right to keep.</li>
+      <li>Except as expressly permitted by law, you must not reverse engineer, decompile, modify or redistribute the App.</li>
+    </ul>
+    <h3>4. Disclaimer</h3>
+    <p>The App is provided on an "as is" and "as available" basis. To the maximum extent permitted by applicable law, we do not warrant that the App will be uninterrupted or error-free. We take reasonable technical measures to protect your data but cannot guarantee absolute security in all circumstances. Please keep your own backups of important files.</p>
+    <h3>5. Limitation of Liability</h3>
+    <p>To the maximum extent permitted by applicable law, PureLifeLab shall not be liable for any indirect, incidental, special or consequential damages (including but not limited to loss of data or loss of profits) arising out of or in connection with the use of or inability to use the App. Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law.</p>
+    <h3>6. Apple-Specific Terms</h3>
+    <ul>
+      <li>These Terms are solely between you and PureLifeLab, and not with Apple Inc. Apple has no obligation whatsoever to furnish any maintenance or support services with respect to the App.</li>
+      <li>In the event of any failure of the App to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) for the App (the App is currently provided free of charge); to the maximum extent permitted by applicable law, Apple will have no other warranty obligation whatsoever with respect to the App.</li>
+      <li>Apple Inc. and its subsidiaries are third-party beneficiaries of these Terms and have the right to enforce these Terms as third-party beneficiaries.</li>
+    </ul>
+    <h3>7. Changes to These Terms</h3>
+    <p>We may update these Terms due to product updates or regulatory requirements. When updated, the new version will be posted on this page with a revised effective date; your continued use of the App after the update constitutes acceptance of the revised Terms.</p>
+    <h3>8. Contact Us</h3>
+    <p><strong>Email:</strong> 675950500@qq.com</p>
     <p>If you have any questions about these Terms, please contact us at the email address above.</p>
-  </div>
-
-  <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-de" data-lang="de" lang="de" data-title="SafeTin Nutzungsbedingungen">
+    <h1>SafeTin Nutzungsbedingungen</h1>
+    <p><strong>Gültig ab:</strong> 18. Dezember 2026</p>
+    <p>Diese Nutzungsbedingungen gelten für SafeTin (im Folgenden „die App“), entwickelt und betrieben von PureLifeLab. Durch die Nutzung der App bestätigen Sie, dass Sie diese Bedingungen gelesen haben und ihnen zustimmen; wenn Sie nicht zustimmen, stellen Sie die Nutzung bitte ein und deinstallieren Sie die App.</p>
+    <h3>1. Lizenz</h3>
+    <p>PureLifeLab gewährt Ihnen eine persönliche, nicht exklusive, nicht übertragbare und beschränkte Lizenz zur Nutzung der App auf Apple-Geräten, die Ihnen gehören oder die Sie kontrollieren, in Übereinstimmung mit den Nutzungsbedingungen des App Store und der Standard-Lizenzvereinbarung für Endnutzer von Apple (Standard-EULA).</p>
+    <h3>2. Ihre Inhalte und Ihre Pflichten</h3>
+    <ul>
+      <li>Fotos, Videos, Dokumente und Notizen, die Sie importieren oder erstellen, werden ausschließlich lokal auf Ihrem Gerät gespeichert; Sie sind allein dafür verantwortlich, dass diese rechtmäßig sind und wie Sie sie verwenden.</li>
+      <li>Bitte merken Sie sich Ihre 6-stellige PIN. Zum Schutz Ihrer Privatsphäre speichert die App Ihre PIN und Ihre Schlüssel nicht und kann sie nicht wiederherstellen. Wenn Sie Ihre PIN vergessen, die App deinstallieren, sie zurücksetzen oder Einträge löschen, gehen die entsprechenden Daten dauerhaft verloren und können nicht wiederhergestellt werden.</li>
+    </ul>
+    <h3>3. Zulässige Nutzung</h3>
+    <ul>
+      <li>Sie dürfen die App nicht für rechtswidrige Zwecke nutzen und keine Inhalte speichern oder verbreiten, zu deren Aufbewahrung Sie nicht berechtigt sind.</li>
+      <li>Soweit gesetzlich nicht ausdrücklich gestattet, dürfen Sie die App nicht zurückentwickeln (Reverse Engineering), dekompilieren, verändern oder weiterverbreiten.</li>
+    </ul>
+    <h3>4. Haftungsausschluss</h3>
+    <p>Die App wird „wie besehen“ und „wie verfügbar“ bereitgestellt. Soweit nach geltendem Recht zulässig, übernehmen wir keine Gewähr dafür, dass die App ununterbrochen oder fehlerfrei funktioniert. Wir treffen angemessene technische Maßnahmen zum Schutz Ihrer Daten, können jedoch unter keinen Umständen absolute Sicherheit garantieren. Bitte bewahren Sie eigene Sicherungskopien wichtiger Dateien auf.</p>
+    <h3>5. Haftungsbeschränkung</h3>
+    <p>Soweit nach geltendem Recht zulässig, haftet PureLifeLab nicht für mittelbare Schäden, Neben- oder Folgeschäden oder besondere Schäden (einschließlich, aber nicht beschränkt auf Datenverlust oder entgangenen Gewinn), die sich aus der Nutzung der App, aus der Unmöglichkeit ihrer Nutzung oder aus einem damit zusammenhängenden Umstand ergeben. Nichts in diesen Bedingungen schließt eine Haftung aus oder beschränkt eine Haftung, die gesetzlich nicht ausgeschlossen oder beschränkt werden kann.</p>
+    <h3>6. Apple-spezifische Bestimmungen</h3>
+    <ul>
+      <li>Diese Bedingungen bestehen ausschließlich zwischen Ihnen und PureLifeLab und nicht mit Apple Inc. Apple ist in keiner Weise verpflichtet, Wartungs- oder Supportleistungen für die App zu erbringen.</li>
+      <li>Sollte die App einer geltenden Gewährleistung nicht entsprechen, können Sie Apple benachrichtigen, und Apple erstattet Ihnen den Kaufpreis (falls vorhanden) für die App (die App wird derzeit kostenlos bereitgestellt); soweit nach geltendem Recht zulässig, hat Apple keine weitergehenden Gewährleistungspflichten in Bezug auf die App.</li>
+      <li>Apple Inc. und ihre Tochtergesellschaften sind Drittbegünstigte dieser Bedingungen und haben das Recht, diese Bedingungen als Drittbegünstigte durchzusetzen.</li>
+    </ul>
+    <h3>7. Änderungen dieser Bedingungen</h3>
+    <p>Wir können diese Bedingungen aufgrund von Produktaktualisierungen oder regulatorischen Anforderungen aktualisieren. Bei einer Aktualisierung wird die neue Fassung auf dieser Seite mit einem überarbeiteten Gültigkeitsdatum veröffentlicht; Ihre fortgesetzte Nutzung der App nach der Aktualisierung gilt als Zustimmung zu den überarbeiteten Bedingungen.</p>
+    <h3>8. Kontakt</h3>
+    <p><strong>E-Mail:</strong> 675950500@qq.com</p>
+    <p>Wenn Sie Fragen zu diesen Bedingungen haben, kontaktieren Sie uns bitte unter der oben genannten E-Mail-Adresse.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-fr" data-lang="fr" lang="fr" data-title="SafeTin Conditions d'utilisation">
+    <h1>SafeTin Conditions d'utilisation</h1>
+    <p><strong>Date d'entrée en vigueur:</strong> 18 décembre 2026</p>
+    <p>Les présentes Conditions d'utilisation s'appliquent à SafeTin (ci-après dénommée « l'App »), développée et maintenue par PureLifeLab. En utilisant l'App, vous reconnaissez avoir lu et accepté les présentes Conditions ; si vous ne les acceptez pas, veuillez cesser d'utiliser l'App et la désinstaller.</p>
+    <h3>1. Licence</h3>
+    <p>PureLifeLab vous accorde une licence personnelle, non exclusive, non transférable et limitée d'utiliser l'App sur les appareils Apple que vous possédez ou contrôlez, conformément aux Conditions d'utilisation de l'App Store et au contrat de licence utilisateur final standard d'Apple (Standard EULA).</p>
+    <h3>2. Votre contenu et vos responsabilités</h3>
+    <ul>
+      <li>Les photos, vidéos, documents et notes que vous importez ou créez sont stockés uniquement localement sur votre appareil ; vous êtes seul responsable de leur légalité et de l'usage que vous en faites.</li>
+      <li>Veuillez mémoriser votre code PIN à 6 chiffres. Pour préserver votre vie privée, l'App ne stocke ni votre code PIN ni vos clés et ne peut les récupérer. Si vous oubliez votre code PIN, si vous désinstallez l'App ou la réinitialisez, ou si vous supprimez des éléments, les données correspondantes sont définitivement perdues et ne peuvent être récupérées.</li>
+    </ul>
+    <h3>3. Utilisation acceptable</h3>
+    <ul>
+      <li>Vous ne devez pas utiliser l'App à des fins illicites ni pour stocker ou diffuser des contenus que vous n'avez pas le droit de conserver.</li>
+      <li>Sauf dans les cas expressément autorisés par la loi, vous ne devez pas procéder à l'ingénierie inverse, décompiler, modifier ou redistribuer l'App.</li>
+    </ul>
+    <h3>4. Avertissement</h3>
+    <p>L'App est fournie « en l'état » et « selon disponibilité ». Dans la mesure maximale permise par la loi applicable, nous ne garantissons pas que l'App sera ininterrompue ni exempte d'erreurs. Nous mettons en œuvre des mesures techniques raisonnables pour protéger vos données, mais ne pouvons garantir une sécurité absolue en toutes circonstances. Veuillez conserver vos propres sauvegardes des fichiers importants.</p>
+    <h3>5. Limitation de responsabilité</h3>
+    <p>Dans la mesure maximale permise par la loi applicable, PureLifeLab ne saurait être tenue responsable des dommages indirects, accessoires, spéciaux ou consécutifs (y compris, sans s'y limiter, la perte de données ou la perte de bénéfices) résultant de l'utilisation de l'App ou de l'impossibilité de l'utiliser. Aucune disposition des présentes Conditions n'exclut ni ne limite une responsabilité qui ne peut être exclue ou limitée en vertu de la loi.</p>
+    <h3>6. Dispositions spécifiques à Apple</h3>
+    <ul>
+      <li>Les présentes Conditions sont conclues uniquement entre vous et PureLifeLab, et non avec Apple Inc. Apple n'a aucune obligation de fournir des services de maintenance ou d'assistance concernant l'App.</li>
+      <li>En cas de manquement de l'App à une garantie applicable, vous pouvez en informer Apple, et Apple vous remboursera le prix d'achat (le cas échéant) de l'App (l'App est actuellement fournie gratuitement) ; dans la mesure maximale permise par la loi applicable, Apple n'aura aucune autre obligation de garantie concernant l'App.</li>
+      <li>Apple Inc. et ses filiales sont des tiers bénéficiaires des présentes Conditions et ont le droit de les faire appliquer en cette qualité de tiers bénéficiaires.</li>
+    </ul>
+    <h3>7. Modifications des présentes Conditions</h3>
+    <p>Nous pouvons mettre à jour les présentes Conditions en raison d'évolutions du produit ou d'exigences réglementaires. En cas de mise à jour, la nouvelle version sera publiée sur cette page avec une date d'entrée en vigueur révisée ; la poursuite de l'utilisation de l'App après la mise à jour vaut acceptation des Conditions révisées.</p>
+    <h3>8. Nous contacter</h3>
+    <p><strong>E-mail:</strong> 675950500@qq.com</p>
+    <p>Pour toute question concernant les présentes Conditions, veuillez nous contacter à l'adresse e-mail indiquée ci-dessus.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-es" data-lang="es" lang="es" data-title="Términos del servicio de SafeTin">
+    <h1>Términos del servicio de SafeTin</h1>
+    <p><strong>Fecha de entrada en vigor:</strong> 18 de diciembre de 2026</p>
+    <p>Los presentes Términos del servicio se aplican a SafeTin (en adelante, «la App»), desarrollada y mantenida por PureLifeLab. Al usar la App, confirmas que has leído y aceptas estos Términos; si no estás de acuerdo, deja de usar la App y desinstálala.</p>
+    <h3>1. Licencia</h3>
+    <p>PureLifeLab te otorga una licencia personal, no exclusiva, no transferible y limitada para usar la App en dispositivos Apple de tu propiedad o bajo tu control, de conformidad con los Términos del servicio del App Store y el Contrato de licencia de usuario final estándar de Apple (Standard EULA).</p>
+    <h3>2. Tu contenido y tus responsabilidades</h3>
+    <ul>
+      <li>Las fotos, los videos, los documentos y las notas que importas o creas se almacenan únicamente de forma local en tu dispositivo; eres el único responsable de su legalidad y del uso que hagas de ellos.</li>
+      <li>Recuerda tu PIN de 6 dígitos. Por tu privacidad, la App no almacena tu PIN ni tus claves y no puede recuperarlos. Si olvidas tu PIN, desinstalas la App, la restableces o eliminas elementos, los datos correspondientes se pierden de forma permanente y no se pueden recuperar.</li>
+    </ul>
+    <h3>3. Uso aceptable</h3>
+    <ul>
+      <li>No debes utilizar la App con ningún fin ilícito ni para almacenar o distribuir contenido que no tengas derecho a conservar.</li>
+      <li>Salvo en los casos expresamente permitidos por la ley, no debes aplicar ingeniería inversa, descompilar, modificar ni redistribuir la App.</li>
+    </ul>
+    <h3>4. Descargo de responsabilidad</h3>
+    <p>La App se proporciona «tal cual» y «según disponibilidad». En la máxima medida permitida por la legislación aplicable, no garantizamos que la App vaya a funcionar sin interrupciones ni errores. Adoptamos medidas técnicas razonables para proteger tus datos, pero no podemos garantizar una seguridad absoluta en todas las circunstancias. Te recomendamos conservar tus propias copias de seguridad de los archivos importantes.</p>
+    <h3>5. Limitación de responsabilidad</h3>
+    <p>En la máxima medida permitida por la legislación aplicable, PureLifeLab no será responsable de ningún daño indirecto, incidental, especial o consecuente (incluidos, entre otros, la pérdida de datos o la pérdida de beneficios) que se derive del uso o de la imposibilidad de uso de la App o guarde relación con ellos. Nada de lo dispuesto en estos Términos excluye o limita la responsabilidad que no pueda excluirse o limitarse por ley.</p>
+    <h3>6. Términos específicos de Apple</h3>
+    <ul>
+      <li>Los presentes Términos se establecen únicamente entre tú y PureLifeLab, y no con Apple Inc. Apple no asume obligación alguna de prestar servicios de mantenimiento o soporte en relación con la App.</li>
+      <li>En caso de que la App no se ajuste a cualquier garantía aplicable, puedes notificarlo a Apple, y Apple te reembolsará el precio de compra (si lo hubiera) de la App (actualmente la App se ofrece de forma gratuita); en la máxima medida permitida por la legislación aplicable, Apple no tendrá ninguna otra obligación de garantía en relación con la App.</li>
+      <li>Apple Inc. y sus filiales son terceros beneficiarios de los presentes Términos y tienen derecho a hacer cumplir estos Términos como terceros beneficiarios.</li>
+    </ul>
+    <h3>7. Cambios en estos Términos</h3>
+    <p>Podemos actualizar estos Términos debido a actualizaciones del producto o a requisitos normativos. Cuando los actualicemos, la nueva versión se publicará en esta página con una fecha de entrada en vigor revisada; si sigues usando la App después de la actualización, se entenderá que aceptas los Términos revisados.</p>
+    <h3>8. Contacto</h3>
+    <p><strong>Correo electrónico:</strong> 675950500@qq.com</p>
+    <p>Si tienes alguna pregunta sobre estos Términos, escríbenos a la dirección de correo electrónico anterior.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-ja" data-lang="ja" lang="ja" data-title="SafeTin 利用規約">
+    <h1>SafeTin 利用規約</h1>
+    <p>発効日：2026年12月18日</p>
+    <p>本利用規約は、PureLifeLab が開発・保守する SafeTin（以下「本アプリ」といいます）に適用されます。本アプリを利用することにより、お客様は本利用規約を読み、これに同意したものとみなされます。同意いただけない場合は、本アプリの使用を中止し、アンインストールしてください。</p>
+    <h3>1. ライセンス</h3>
+    <p>PureLifeLab は、お客様に対し、App Store の利用規約および Apple の標準エンドユーザーライセンス契約（Standard EULA）に従い、お客様が所有または管理する Apple 製端末上で本アプリを使用するための、個人的、非独占的、譲渡不能かつ限定的なライセンスを付与します。</p>
+    <h3>2. お客様のコンテンツと責任</h3>
+    <ul>
+      <li>お客様がインポートまたは作成した写真、動画、書類、メモは、お客様の端末内にのみ保存されます。これらの適法性および利用方法については、お客様が単独で責任を負います。</li>
+      <li>6桁の PIN は必ず記憶しておいてください。プライバシー保護のため、本アプリはお客様の PIN や鍵を保存せず、復元することもできません。PIN を忘れた場合、本アプリをアンインストールした場合、リセットした場合、または項目を削除した場合、対応するデータは永久に失われ、復元することができません。</li>
+    </ul>
+    <h3>3. 利用の制限</h3>
+    <ul>
+      <li>お客様は、本アプリを違法な目的で使用したり、保有する権利のないコンテンツを保存または配布したりしてはなりません。</li>
+      <li>法律で明示的に許容されている場合を除き、本アプリのリバースエンジニアリング、逆コンパイル、改変、再配布を行ってはなりません。</li>
+    </ul>
+    <h3>4. 免責事項</h3>
+    <p>本アプリは「現状有姿」かつ「提供可能な範囲」で提供されます。適用法の許す最大限の範囲において、当社は本アプリが中断なく動作すること、またはエラーが発生しないことを保証しません。当社はお客様のデータを保護するために合理的な技術的手段を講じますが、あらゆる状況における完全な安全性を保証することはできません。重要なファイルについては、お客様ご自身でバックアップを保管してください。</p>
+    <h3>5. 責任の制限</h3>
+    <p>適用法の許す最大限の範囲において、PureLifeLab は、本アプリの利用または利用不能から生じる、またはこれに関連する、いかなる間接的、付随的、特別、または結果的な損害（データの損失や利益の損失を含みますがこれらに限られません）についても責任を負いません。本利用規約のいずれの条項も、法律により除外または制限できない責任を除外または制限するものではありません。</p>
+    <h3>6. Apple に固有の条項</h3>
+    <ul>
+      <li>本利用規約は、お客様と PureLifeLab との間でのみ成立するものであり、Apple Inc. との間で成立するものではありません。Apple は、本アプリに関する保守またはサポートサービスを提供する義務を一切負いません。</li>
+      <li>本アプリが適用されるいかなる保証にも適合しない場合、お客様は Apple に通知することができ、Apple は本アプリの購入価格（該当する場合）を返金します（本アプリは現在無償で提供されています）。適用法の許す最大限の範囲において、Apple は本アプリに関するその他の保証義務を一切負いません。</li>
+      <li>Apple Inc. およびその子会社は本利用規約の第三者受益者であり、第三者受益者として本利用規約を行使する権利を有します。</li>
+    </ul>
+    <h3>7. 本利用規約の変更</h3>
+    <p>当社は、製品のアップデートまたは規制上の要請により、本利用規約を改定することがあります。改定された場合は、本ページに新しいバージョンを発効日の変更とともに掲載します。改定後も本アプリの利用を継続することは、改定後の利用規約に同意されたものとみなされます。</p>
+    <h3>8. お問い合わせ</h3>
+    <p>メール：675950500@qq.com</p>
+    <p>本利用規約についてご不明な点がある場合は、上記のメールアドレスまでお問い合わせください。</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-ko" data-lang="ko" lang="ko" data-title="SafeTin 서비스 약관">
+    <h1>SafeTin 서비스 약관</h1>
+    <p><strong>시행일:</strong> 2026년 12월 18일</p>
+    <p>본 서비스 약관은 PureLifeLab이 개발하고 유지 관리하는 SafeTin(이하 "본 앱")에 적용됩니다. 본 앱을 사용함으로써 귀하는 본 약관을 읽고 이에 동의하였음을 인정하게 됩니다. 동의하지 않으시는 경우 본 앱의 사용을 중단하고 앱을 삭제해 주시기 바랍니다.</p>
+    <h3>1. 라이선스</h3>
+    <p>PureLifeLab은 귀하가 소유하거나 관리하는 Apple 기기에서 App Store 서비스 약관 및 Apple의 표준 최종 사용자 라이선스 계약(Standard EULA)에 따라 본 앱을 사용할 수 있는 개인적이고 비독점적이며 양도 불가한 제한적 라이선스를 귀하에게 부여합니다.</p>
+    <h3>2. 귀하의 콘텐츠 및 책임</h3>
+    <ul>
+      <li>귀하가 가져오거나 생성한 사진, 동영상, 문서 및 메모는 귀하의 기기에 로컬로만 저장되며, 그 적법성과 사용 방식에 대한 책임은 전적으로 귀하에게 있습니다.</li>
+      <li>6자리 PIN을 반드시 기억하시기 바랍니다. 개인정보 보호를 위해 본 앱은 귀하의 PIN이나 키를 저장하지 않으며 이를 복구할 수 없습니다. PIN을 잊어버리거나 본 앱을 삭제, 초기화 또는 항목을 삭제하는 경우 해당 데이터는 영구적으로 손실되며 복구할 수 없습니다.</li>
+    </ul>
+    <h3>3. 허용되는 사용</h3>
+    <ul>
+      <li>귀하는 본 앱을 불법적인 목적으로 사용하거나, 보관할 권리가 없는 콘텐츠를 저장 또는 유포해서는 안 됩니다.</li>
+      <li>법률이 명시적으로 허용하는 경우를 제외하고, 귀하는 본 앱을 리버스 엔지니어링, 디컴파일, 수정 또는 재배포해서는 안 됩니다.</li>
+    </ul>
+    <h3>4. 면책</h3>
+    <p>본 앱은 "있는 그대로" 및 "이용 가능한 상태로" 제공됩니다. 관련 법률이 허용하는 최대 범위 내에서, 당사는 본 앱이 중단 없이 또는 오류 없이 작동할 것을 보증하지 않습니다. 당사는 귀하의 데이터를 보호하기 위해 합리적인 기술적 조치를 취하지만 모든 상황에서 절대적인 보안을 보장할 수는 없습니다. 중요한 파일은 귀하가 직접 백업해 두시기 바랍니다.</p>
+    <h3>5. 책임의 제한</h3>
+    <p>관련 법률이 허용하는 최대 범위 내에서, PureLifeLab은 본 앱의 사용 또는 사용 불능으로 인해 발생하는 모든 간접적, 부수적, 특별 또는 결과적 손해(데이터 손실 또는 이익 손실을 포함하되 이에 국한되지 않음)에 대해 책임을 지지 않습니다. 본 약관의 어떠한 규정도 법률에 따라 배제하거나 제한할 수 없는 책임을 배제하거나 제한하지 않습니다.</p>
+    <h3>6. Apple 관련 조항</h3>
+    <ul>
+      <li>본 약관은 귀하와 PureLifeLab 간에만 존재하며 Apple Inc.와는 무관합니다. Apple은 본 앱과 관련하여 유지보수 또는 지원 서비스를 제공할 어떠한 의무도 부담하지 않습니다.</li>
+      <li>본 앱이 적용되는 어떠한 보증에도 부합하지 않는 경우, 귀하는 Apple에 이를 통보할 수 있으며 Apple은 본 앱의 구입 가격(있는 경우)을 환불합니다(본 앱은 현재 무료로 제공됩니다). 관련 법률이 허용하는 최대 범위 내에서 Apple은 본 앱과 관련하여 그 밖의 어떠한 보증 의무도 부담하지 않습니다.</li>
+      <li>Apple Inc. 및 그 자회사는 본 약관의 제3자 수익자이며 제3자 수익자로서 본 약관을 집행할 권리를 가집니다.</li>
+    </ul>
+    <h3>7. 본 약관의 변경</h3>
+    <p>당사는 제품 업데이트 또는 규제 요구사항에 따라 본 약관을 개정할 수 있습니다. 개정 시 개정된 시행일과 함께 새 버전을 본 페이지에 게시하며, 개정 이후에도 본 앱을 계속 사용하는 것은 개정된 약관에 동의하는 것으로 인정됩니다.</p>
+    <h3>8. 문의하기</h3>
+    <p><strong>이메일:</strong> 675950500@qq.com</p>
+    <p>본 약관에 관해 문의 사항이 있으시면 위 이메일 주소로 연락해 주시기 바랍니다.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-pt-BR" data-lang="pt-BR" lang="pt-BR" data-title="Termos de Serviço do SafeTin">
+    <h1>Termos de Serviço do SafeTin</h1>
+    <p><strong>Data de vigência:</strong> 18 de dezembro de 2026</p>
+    <p>Estes Termos de Serviço aplicam-se ao SafeTin (doravante referido como "o App"), desenvolvido e mantido pela PureLifeLab. Ao usar o App, você confirma que leu e concorda com estes Termos; caso não concorde, interrompa o uso e desinstale o App.</p>
+    <h3>1. Licença</h3>
+    <p>A PureLifeLab concede a você uma licença pessoal, não exclusiva, não transferível e limitada para usar o App em dispositivos Apple que você possui ou controla, em conformidade com os Termos de Serviço do App Store e com o Contrato de Licença de Usuário Final Padrão da Apple (Standard EULA).</p>
+    <h3>2. Seu Conteúdo e Suas Responsabilidades</h3>
+    <ul>
+      <li>Fotos, vídeos, documentos e notas que você importa ou cria são armazenados apenas localmente no seu dispositivo; você é o único responsável pela legalidade deles e pela forma como os utiliza.</li>
+      <li>Lembre-se do seu PIN de 6 dígitos. Para sua privacidade, o App não armazena seu PIN nem suas chaves e não pode recuperá-los. Se você esquecer o PIN, desinstalar o App, redefini-lo ou excluir itens, os dados correspondentes serão perdidos permanentemente e não poderão ser recuperados.</li>
+    </ul>
+    <h3>3. Uso Aceitável</h3>
+    <ul>
+      <li>Você não deve usar o App para qualquer finalidade ilícita nem para armazenar ou distribuir conteúdo que você não tenha o direito de manter.</li>
+      <li>Exceto quando expressamente permitido por lei, você não deve fazer engenharia reversa, descompilar, modificar ou redistribuir o App.</li>
+    </ul>
+    <h3>4. Isenção de Garantias</h3>
+    <p>O App é fornecido na base "no estado em que se encontra" e "conforme disponível". Na máxima extensão permitida pela lei aplicável, não garantimos que o App será ininterrupto ou isento de erros. Adotamos medidas técnicas razoáveis para proteger seus dados, mas não podemos garantir segurança absoluta em todas as circunstâncias. Mantenha seus próprios backups dos arquivos importantes.</p>
+    <h3>5. Limitação de Responsabilidade</h3>
+    <p>Na máxima extensão permitida pela lei aplicável, a PureLifeLab não será responsável por quaisquer danos indiretos, incidentais, especiais ou consequentes (incluindo, entre outros, perda de dados ou perda de lucros) decorrentes ou relacionados ao uso ou à incapacidade de uso do App. Nada nestes Termos exclui ou limita responsabilidade que não possa ser excluída ou limitada por lei.</p>
+    <h3>6. Termos Específicos da Apple</h3>
+    <ul>
+      <li>Estes Termos são celebrados exclusivamente entre você e a PureLifeLab, e não com a Apple Inc. A Apple não tem qualquer obrigação de fornecer serviços de manutenção ou suporte em relação ao App.</li>
+      <li>Na hipótese de o App não estar em conformidade com qualquer garantia aplicável, você poderá notificar a Apple, e a Apple reembolsará o preço de compra (se houver) do App (o App é atualmente fornecido gratuitamente); na máxima extensão permitida pela lei aplicável, a Apple não terá qualquer outra obrigação de garantia em relação ao App.</li>
+      <li>A Apple Inc. e suas subsidiárias são beneficiárias terceiras destes Termos e têm o direito de fazer cumprir estes Termos na qualidade de beneficiárias terceiras.</li>
+    </ul>
+    <h3>7. Alterações destes Termos</h3>
+    <p>Podemos atualizar estes Termos em razão de atualizações do produto ou de exigências regulatórias. Quando atualizados, a nova versão será publicada nesta página com uma data de vigência revisada; o uso continuado do App após a atualização constitui aceitação dos Termos revisados.</p>
+    <h3>8. Fale Conosco</h3>
+    <p><strong>E-mail:</strong> 675950500@qq.com</p>
+    <p>Se você tiver alguma dúvida sobre estes Termos, entre em contato conosco pelo endereço de e-mail acima.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="terms-ar" data-lang="ar" lang="ar" data-title="شروط الخدمة لتطبيق SafeTin">
+    <h1>شروط الخدمة لتطبيق SafeTin</h1>
+    <p><strong>تاريخ السريان:</strong> 18 ديسمبر 2026</p>
+    <p>تنطبق شروط الخدمة هذه على تطبيق SafeTin (المشار إليه فيما يلي باسم "التطبيق")، الذي طورته وتتولى صيانته PureLifeLab. وباستخدامك التطبيق، فإنك تُقرّ بأنك قرأت هذه الشروط ووافقت عليها؛ وإذا لم توافق عليها، يُرجى التوقّف عن استخدام التطبيق وإلغاء تثبيته.</p>
+    <h3>1. الترخيص</h3>
+    <p>يمنحك PureLifeLab ترخيصًا شخصيًا غير حصري وغير قابل للتحويل ومحدودًا لاستخدام التطبيق على أجهزة Apple التي تملكها أو تتحكّم بها، وفقًا لشروط خدمة App Store واتفاقية ترخيص المستخدم النهائي القياسية من Apple (Standard EULA).</p>
+    <h3>2. محتواك ومسؤولياتك</h3>
+    <ul>
+      <li>تُخزَّن الصور ومقاطع الفيديو والمستندات والملاحظات التي تستوردها أو تنشئها محليًا على جهازك فقط؛ وأنت المسؤول وحدك عن مشروعيتها وعن كيفية استخدامك لها.</li>
+      <li>يُرجى تذكّر رمز PIN المكوّن من 6 أرقام. حفاظًا على خصوصيتك، لا يخزّن التطبيق رمز PIN الخاص بك ولا مفاتيحك، ولا يمكنه استعادتها. وإذا نسيت رمز PIN، أو ألغيت تثبيت التطبيق، أو أعدت تعيينه، أو حذفت عناصر، فإن البيانات المقابلة تُفقد نهائيًا ولا يمكن استعادتها.</li>
+    </ul>
+    <h3>3. الاستخدام المقبول</h3>
+    <ul>
+      <li>يجب ألا تستخدم التطبيق لأي غرض غير قانوني أو لتخزين أو توزيع محتوى لا يحق لك الاحتفاظ به.</li>
+      <li>باستثناء ما يسمح به القانون صراحةً، يجب ألا تقوم بهندسة التطبيق عكسيًا أو بفكّ ترجمته أو بتعديله أو بإعادة توزيعه.</li>
+    </ul>
+    <h3>4. إخلاء المسؤولية</h3>
+    <p>يُقدَّم التطبيق "كما هو" و"كما هو متاح". وإلى أقصى حدّ يسمح به القانون المعمول به، لا نضمن أن يكون التطبيق بلا انقطاع أو خاليًا من الأخطاء. ونتّخذ تدابير تقنية معقولة لحماية بياناتك، لكننا لا نستطيع ضمان أمان مطلق في جميع الظروف. يُرجى الاحتفاظ بنسخ احتياطية خاصة بك للملفات المهمة.</p>
+    <h3>5. حدود المسؤولية</h3>
+    <p>إلى أقصى حدّ يسمح به القانون المعمول به، لا يتحمّل PureLifeLab المسؤولية عن أي أضرار غير مباشرة أو عرضية أو خاصة أو تبعية (بما في ذلك على سبيل المثال لا الحصر فقدان البيانات أو خسارة الأرباح) تنشأ عن استخدام التطبيق أو عدم القدرة على استخدامه أو ترتبط بهما. ولا شيء في هذه الشروط يستثني أو يحدّ من أي مسؤولية لا يجوز استثناؤها أو الحدّ منها بموجب القانون.</p>
+    <h3>6. الشروط الخاصة بشركة Apple</h3>
+    <ul>
+      <li>تُبرم هذه الشروط بينك وبين PureLifeLab فقط، وليس مع Apple Inc. ولا تتحمّل Apple أي التزام على الإطلاق بتقديم أي خدمات صيانة أو دعم فيما يتعلق بالتطبيق.</li>
+      <li>في حال إخفاق التطبيق في الالتزام بأي ضمان معمول به، يمكنك إبلاغ Apple، وستردّ Apple سعر الشراء (إن وُجد) للتطبيق (والتطبيق يُقدَّم حاليًا مجانًا)؛ وإلى أقصى حدّ يسمح به القانون المعمول به، لن يكون على Apple أي التزام آخر بأي ضمان فيما يتعلق بالتطبيق.</li>
+      <li>تُعدّ Apple Inc. وشركاتها التابعة من المستفيدين من هذه الشروط كأطراف ثالثة، ولها الحق في إنفاذ هذه الشروط بوصفها مستفيدًا من الأطراف الثالثة.</li>
+    </ul>
+    <h3>7. التغييرات على هذه الشروط</h3>
+    <p>قد نقوم بتحديث هذه الشروط بسبب تحديثات المنتج أو المتطلبات التنظيمية. وعند التحديث، تُنشر النسخة الجديدة على هذه الصفحة مع تاريخ سريان منقَّح؛ ويُعدّ استمرارك في استخدام التطبيق بعد التحديث موافقةً على الشروط المنقَّحة.</p>
+    <h3>8. اتصل بنا</h3>
+    <p><strong>البريد الإلكتروني:</strong> 675950500@qq.com</p>
+    <p>إذا كانت لديك أي أسئلة حول هذه الشروط، يُرجى التواصل معنا عبر عنوان البريد الإلكتروني أعلاه.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <script>
+(function () {
+  var CODES = ["zh-Hans", "en", "de", "fr", "es", "ja", "ko", "pt-BR", "ar"];
+  function norm(l) {
+    if (!l) return null;
+    l = String(l).replace("_", "-");
+    if (/^zh/i.test(l)) return "zh-Hans";
+    if (/^pt/i.test(l)) return "pt-BR";
+    if (/^ar/i.test(l)) return "ar";
+    var b = l.split("-")[0].toLowerCase();
+    if (CODES.indexOf(b) >= 0) return b;
+    return CODES.indexOf(l) >= 0 ? l : null;
+  }
+  var q = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+  var chosen = norm(q);
+  if (!chosen) {
+    var nav = norm(navigator.language) || norm((navigator.languages || [])[0]);
+    chosen = nav && CODES.indexOf(nav) >= 0 ? nav : "en";
+  }
+  var pages = document.querySelectorAll(".page");
+  for (var i = 0; i < pages.length; i++) {
+    var p = pages[i];
+    var on = p.getAttribute("data-lang") === chosen;
+    p.hidden = !on;
+    if (on && p.getAttribute("data-title")) document.title = p.getAttribute("data-title");
+  }
+  document.documentElement.lang = chosen;
+  document.documentElement.dir = chosen === "ar" ? "rtl" : "ltr";
+  var links = document.querySelectorAll(".langs a");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    var code = a.getAttribute("data-lang");
+    a.setAttribute("aria-current", code === chosen ? "true" : "false");
+    a.href = "?lang=" + encodeURIComponent(code);
+  }
+})();
+  </script>
 </body>
-
 </html>

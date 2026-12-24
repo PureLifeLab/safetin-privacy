@@ -1,74 +1,257 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>SafeTin 支持 | SafeTin Support</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>SafeTin Support</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
-    h1 { font-size: 1.8rem; margin: 1.5rem 0 1rem; color: #1d1d1f; text-align: center; font-weight: 600; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; max-width: 800px; margin: 0 auto; padding: 1.5rem 1.5rem 2rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
+    h1 { font-size: 1.8rem; margin: 1rem 0 1rem; color: #1d1d1f; text-align: center; font-weight: 600; }
     h2 { font-size: 1.5rem; margin: 1.5rem 0 0.8rem; color: #1d1d1f; text-align: center; font-weight: 500; }
-    h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; color: #1d1d1f; border-left: 3px solid #007aff; padding-left: 0.8rem; font-weight: 600; }
-    h4 { font-size: 1.1rem; margin: 0 0 0.8rem; color: #6e6e73; font-weight: normal; }
+    h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; color: #1d1d1f; border-inline-start: 3px solid #007aff; padding-inline-start: 0.8rem; font-weight: 600; }
     p { margin: 0.8rem 0; font-size: 1rem; }
-    ul { padding-left: 1.8rem; margin: 0.8rem 0; list-style: disc; }
+    ul { padding-inline-start: 1.8rem; margin: 0.8rem 0; list-style: disc; }
     li { margin: 0.6rem 0; font-size: 1rem; }
     a { color: #007aff; }
+    .langs { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; justify-content: center; margin: 0 0 1rem; padding: 0 0 0.9rem; border-bottom: 1px solid #e6e6e6; }
+    .langs a { font-size: 0.92rem; text-decoration: none; }
+    .langs a[aria-current="true"] { font-weight: 600; text-decoration: underline; }
+    .page[hidden] { display: none; }
+    .intro { text-align: center; color: #6e6e73; }
+    .links { margin: 2rem 0; text-align: center; }
+    .links a { display: inline-block; margin: 0.3rem 0.8rem; text-decoration: none; }
     .contact { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e6e6e6; }
     .footer { font-size: 0.9rem; color: #6e6e73; text-align: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e6e6e6; }
     strong { color: #1d1d1f; font-weight: 600; }
     @media (prefers-color-scheme: dark) {
       body { color: #f5f5f7; background-color: #1d1d1f; }
-      h1, h2, h3, strong { color: #f5f5f7; }
-      h4, .footer { color: #a1a1a6; }
-      .contact, .footer { border-color: #38383a; }
+      h1, h3, strong { color: #f5f5f7; }
+      .intro, .footer { color: #a1a1a6; }
+      .contact, .footer, .langs { border-color: #38383a; }
       a { color: #0a84ff; }
     }
   </style>
 </head>
-
 <body>
-  <h1>SafeTin 支持</h1>
-  <h2>SafeTin Support</h2>
-
-  <p>SafeTin 是由 PureLifeLab 开发的完全离线的本地加密保险箱，用于在设备本地安全保存照片、视频、文档和笔记。</p>
-  <p>SafeTin is a fully offline, on-device encrypted vault developed by PureLifeLab for keeping your photos, videos, documents and notes safe on your device.</p>
-
-  <h3>常见问题</h3>
-  <h4>Frequently Asked Questions</h4>
-
-  <ul>
-    <li><strong>忘记密码怎么办？</strong>出于隐私保护，本应用不保存也无法找回你的 6 位数字密码或密钥。忘记密码后将无法解密已有数据，只能在设置中重置本应用后重新开始。</li>
-    <li><strong>I forgot my PIN. What can I do?</strong> For your privacy, the App does not store your 6-digit PIN or keys and cannot recover them. If you forget your PIN, existing data cannot be decrypted; you will need to reset the App in Settings and start over.</li>
-
-    <li><strong>如何导入照片、视频和文档？</strong>在主界面点击导入，可从相册、相机或「文件」中选择内容。文件导入时即使用 AES-256-GCM 加密，并仅保存在设备沙盒内。</li>
-    <li><strong>How do I import photos, videos and documents?</strong> Tap Import on the main screen and choose items from your photo library, camera or Files. Files are encrypted with AES-256-GCM on import and stored only inside the app sandbox on your device.</li>
-
-    <li><strong>面容 ID / 触控 ID 无法使用？</strong>请先在 iOS 系统设置中确认已为本应用启用面容 ID 或触控 ID，并确保应用内已开启生物识别解锁。仍无法识别时，可使用 6 位数字密码解锁。</li>
-    <li><strong>Face ID / Touch ID is not working.</strong> Make sure Face ID or Touch ID is enabled for the App in iOS Settings and that biometric unlock is turned on in the App. If it still does not work, unlock with your 6-digit PIN.</li>
-
-    <li><strong>如何启用数字键盘解锁界面或备用保险箱？</strong>在「设置」中打开「数字键盘锁定界面」开关，解锁页会使用数字键盘样式；设置独立的备用密码后，可打开单独的备用保险箱，其中的文件和笔记单独存储并使用独立密钥加密。</li>
-    <li><strong>How do I turn on the keypad unlock screen or secondary vault?</strong> In Settings, turn on Keypad Lock Screen to use a numeric keypad unlock screen. Set a separate secondary PIN to open a separate secondary vault whose files and notes are stored separately and encrypted with their own key.</li>
-
-    <li><strong>数据会上传到云端吗？</strong>不会。本应用完全离线，无需账号，不联网、不收集任何个人数据，文件仅保存在你的设备上，并已排除在 iCloud 备份之外。</li>
-    <li><strong>Is my data uploaded to the cloud?</strong> No. The App is fully offline, requires no account, does not access the network and collects no personal data. Your files stay on your device and are excluded from iCloud backups.</li>
-
-    <li><strong>如何删除全部数据？</strong>可在「设置」中重置本应用以清除全部本地数据，或直接卸载本应用。</li>
-    <li><strong>How do I delete all data?</strong> You can reset the App in Settings to erase all local data, or simply uninstall the App.</li>
-  </ul>
-
-  <h3>联系我们</h3>
-  <h4>Contact Us</h4>
-
-  <div class="contact">
-    <p><strong>邮箱：</strong>675950500@qq.com</p>
-    <p><strong>Email:</strong> 675950500@qq.com</p>
-    <p>如果以上内容没有解决你的问题，或你对本应用有任何建议，请通过上述邮箱联系我们，我们会尽快回复。</p>
-    <p>If the information above does not resolve your issue, or if you have any suggestions, please contact us at the email address above. We will reply as soon as possible.</p>
-  </div>
-
-  <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  <nav class="langs" aria-label="Language">
+    <a href="?lang=zh-Hans" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+    <a href="?lang=en" data-lang="en" hreflang="en" lang="en">English</a>
+    <a href="?lang=de" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+    <a href="?lang=fr" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+    <a href="?lang=es" data-lang="es" hreflang="es" lang="es">Español</a>
+    <a href="?lang=ja" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+    <a href="?lang=ko" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+    <a href="?lang=pt-BR" data-lang="pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+    <a href="?lang=ar" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+  <article class="page" id="support-zh-Hans" data-lang="zh-Hans" lang="zh-Hans" data-title="SafeTin 支持">
+    <h1>SafeTin 支持</h1>
+    <p class="intro">SafeTin 是由 PureLifeLab 开发的完全离线的本地加密保险箱，用于在设备本地安全保存照片、视频、文档和笔记。</p>
+    <h3>常见问题</h3>
+    <ul>
+      <li><strong>忘记密码怎么办？</strong> 出于隐私保护，本应用不保存也无法找回你的 6 位数字密码或密钥。忘记密码后将无法解密已有数据，只能在设置中重置本应用后重新开始。</li>
+      <li><strong>如何导入照片、视频和文档？</strong> 在主界面点击导入，可从相册、相机或「文件」中选择内容。文件导入时即使用 AES-256-GCM 加密，并仅保存在设备沙盒内。</li>
+      <li><strong>面容 ID / 触控 ID 无法使用？</strong> 请先在 iOS 系统设置中确认已为本应用启用面容 ID 或触控 ID，并确保应用内已开启生物识别解锁。仍无法识别时，可使用 6 位数字密码解锁。</li>
+      <li><strong>如何启用数字键盘解锁界面或备用保险箱？</strong> 在「设置」中打开「数字键盘锁定界面」开关，解锁页会使用数字键盘样式；设置独立的备用密码后，可打开单独的备用保险箱，其中的文件和笔记单独存储并使用独立密钥加密。</li>
+      <li><strong>数据会上传到云端吗？</strong> 不会。本应用完全离线，无需账号，不联网、不收集任何个人数据，文件仅保存在你的设备上，并已排除在 iCloud 备份之外。</li>
+      <li><strong>如何删除全部数据？</strong> 可在「设置」中重置本应用以清除全部本地数据，或直接卸载本应用。</li>
+    </ul>
+    <h3>联系我们</h3>
+    <div class="contact">
+      <p><strong>邮箱：</strong> 675950500@qq.com</p>
+      <p>如果以上内容没有解决你的问题，或你对本应用有任何建议，请通过上述邮箱联系我们，我们会尽快回复。</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-en" data-lang="en" lang="en" data-title="SafeTin Support">
+    <h1>SafeTin Support</h1>
+    <p class="intro">SafeTin is a fully offline, on-device encrypted vault developed by PureLifeLab for keeping your photos, videos, documents and notes safe on your device.</p>
+    <h3>Frequently Asked Questions</h3>
+    <ul>
+      <li><strong>I forgot my PIN. What can I do?</strong> For your privacy, the App does not store your 6-digit PIN or keys and cannot recover them. If you forget your PIN, existing data cannot be decrypted; you will need to reset the App in Settings and start over.</li>
+      <li><strong>How do I import photos, videos and documents?</strong> Tap Import on the main screen and choose items from your photo library, camera or Files. Files are encrypted with AES-256-GCM on import and stored only inside the app sandbox on your device.</li>
+      <li><strong>Face ID / Touch ID is not working.</strong> Make sure Face ID or Touch ID is enabled for the App in iOS Settings and that biometric unlock is turned on in the App. If it still does not work, unlock with your 6-digit PIN.</li>
+      <li><strong>How do I turn on the keypad unlock screen or secondary vault?</strong> In Settings, turn on Keypad Lock Screen to use a numeric keypad unlock screen. Set a separate secondary PIN to open a separate secondary vault whose files and notes are stored separately and encrypted with their own key.</li>
+      <li><strong>Is my data uploaded to the cloud?</strong> No. The App is fully offline, requires no account, does not access the network and collects no personal data. Your files stay on your device and are excluded from iCloud backups.</li>
+      <li><strong>How do I delete all data?</strong> You can reset the App in Settings to erase all local data, or simply uninstall the App.</li>
+    </ul>
+    <h3>Contact Us</h3>
+    <div class="contact">
+      <p><strong>Email:</strong> 675950500@qq.com</p>
+      <p>If the information above does not resolve your issue, or if you have any suggestions, please contact us at the email address above. We will reply as soon as possible.</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-de" data-lang="de" lang="de" data-title="SafeTin Support">
+    <h1>SafeTin Support</h1>
+    <p class="intro">SafeTin ist ein vollständig offline arbeitender, lokal verschlüsselter Tresor von PureLifeLab, in dem Sie Fotos, Videos, Dokumente und Notizen sicher auf Ihrem Gerät aufbewahren.</p>
+    <h3>Häufig gestellte Fragen</h3>
+    <ul>
+      <li><strong>Ich habe meine PIN vergessen. Was kann ich tun?</strong> Zu Ihrem Schutz speichert die App Ihre 6-stellige PIN und Ihre Schlüssel nicht und kann sie nicht wiederherstellen. Wenn Sie Ihre PIN vergessen, lassen sich vorhandene Daten nicht mehr entschlüsseln; Sie müssen die App in den Einstellungen zurücksetzen und neu beginnen.</li>
+      <li><strong>Wie importiere ich Fotos, Videos und Dokumente?</strong> Tippen Sie auf dem Hauptbildschirm auf „Importieren“ und wählen Sie Elemente aus Ihrer Fotomediathek, der Kamera oder der App „Dateien“. Die Dateien werden beim Import mit AES-256-GCM verschlüsselt und nur in der App-Sandbox auf Ihrem Gerät gespeichert.</li>
+      <li><strong>Face ID / Touch ID funktioniert nicht.</strong> Stellen Sie in den iOS-Einstellungen sicher, dass Face ID oder Touch ID für die App aktiviert ist, und prüfen Sie, ob die biometrische Entsperrung in der App eingeschaltet ist. Wenn es weiterhin nicht klappt, entsperren Sie mit Ihrer 6-stelligen PIN.</li>
+      <li><strong>Wie aktiviere ich den Ziffernfeld-Sperrbildschirm oder den zweiten Tresor?</strong> Schalten Sie in den Einstellungen die Option „Ziffernfeld-Sperrbildschirm“ ein, um den Sperrbildschirm mit Ziffernfeld zu verwenden. Legen Sie eine separate zweite PIN fest, um einen eigenen zweiten Tresor zu öffnen, dessen Dateien und Notizen getrennt gespeichert und mit einem eigenen Schlüssel verschlüsselt werden.</li>
+      <li><strong>Werden meine Daten in die Cloud hochgeladen?</strong> Nein. Die App arbeitet vollständig offline, benötigt kein Konto, greift nicht auf das Netzwerk zu und erhebt keine personenbezogenen Daten. Ihre Dateien bleiben auf Ihrem Gerät und sind von iCloud-Backups ausgeschlossen.</li>
+      <li><strong>Wie lösche ich alle Daten?</strong> Sie können die App in den Einstellungen zurücksetzen, um alle lokalen Daten zu löschen, oder die App einfach deinstallieren.</li>
+    </ul>
+    <h3>Kontakt</h3>
+    <div class="contact">
+      <p><strong>E-Mail:</strong> 675950500@qq.com</p>
+      <p>Wenn die oben genannten Informationen Ihr Problem nicht lösen oder Sie Anregungen zur App haben, kontaktieren Sie uns bitte über die oben stehende E-Mail-Adresse. Wir antworten so schnell wie möglich.</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-fr" data-lang="fr" lang="fr" data-title="Assistance SafeTin">
+    <h1>Assistance SafeTin</h1>
+    <p class="intro">SafeTin est un coffre entièrement hors ligne et chiffré sur votre appareil, développé par PureLifeLab, pour conserver en sécurité vos photos, vidéos, documents et notes sur votre appareil.</p>
+    <h3>Questions fréquentes</h3>
+    <ul>
+      <li><strong>J'ai oublié mon code PIN. Que faire ?</strong> Pour votre confidentialité, l'App ne conserve ni votre code PIN à 6 chiffres ni vos clés, et ne peut pas les récupérer. En cas d'oubli, les données existantes ne peuvent plus être déchiffrées ; vous devrez réinitialiser l'App dans les Réglages et recommencer.</li>
+      <li><strong>Comment importer des photos, des vidéos et des documents ?</strong> Touchez Importer sur l'écran principal et choisissez des éléments dans votre photothèque, l'appareil photo ou l'app Fichiers. Les fichiers sont chiffrés avec AES-256-GCM dès l'import et enregistrés uniquement dans le bac à sable de l'App sur votre appareil.</li>
+      <li><strong>Face ID / Touch ID ne fonctionne pas.</strong> Vérifiez dans les Réglages iOS que Face ID ou Touch ID est activé pour l'App, et assurez-vous que le déverrouillage biométrique est activé dans l'App. Si cela ne fonctionne toujours pas, déverrouillez avec votre code PIN à 6 chiffres.</li>
+      <li><strong>Comment activer l'écran de verrouillage à pavé numérique ou le second coffre ?</strong> Dans Réglages, activez l'option Écran de verrouillage à pavé numérique pour utiliser un pavé numérique. Définissez un second code PIN distinct pour ouvrir un second coffre séparé, dont les fichiers et notes sont stockés séparément et chiffrés avec leur propre clé.</li>
+      <li><strong>Mes données sont-elles envoyées dans le cloud ?</strong> Non. L'App fonctionne entièrement hors ligne, ne nécessite aucun compte, n'accède pas au réseau et ne collecte aucune donnée personnelle. Vos fichiers restent sur votre appareil et sont exclus des sauvegardes iCloud.</li>
+      <li><strong>Comment supprimer toutes les données ?</strong> Vous pouvez réinitialiser l'App dans les Réglages pour effacer toutes les données locales, ou simplement désinstaller l'App.</li>
+    </ul>
+    <h3>Nous contacter</h3>
+    <div class="contact">
+      <p><strong>E-mail :</strong> 675950500@qq.com</p>
+      <p>Si les informations ci-dessus ne répondent pas à votre question, ou si vous avez des suggestions concernant l'App, contactez-nous à l'adresse e-mail ci-dessus. Nous vous répondrons dès que possible.</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-es" data-lang="es" lang="es" data-title="Soporte de SafeTin">
+    <h1>Soporte de SafeTin</h1>
+    <p class="intro">SafeTin es una caja fuerte totalmente sin conexión y cifrada en el dispositivo, desarrollada por PureLifeLab para guardar de forma segura tus fotos, videos, documentos y notas en tu dispositivo.</p>
+    <h3>Preguntas frecuentes</h3>
+    <ul>
+      <li><strong>Olvidé mi PIN. ¿Qué puedo hacer?</strong> Para proteger tu privacidad, la App no guarda tu PIN de 6 dígitos ni tus claves y no puede recuperarlos. Si olvidas tu PIN, los datos existentes no se podrán descifrar; tendrás que restablecer la App en Ajustes y empezar de nuevo.</li>
+      <li><strong>¿Cómo importo fotos, videos y documentos?</strong> Toca Importar en la pantalla principal y elige elementos de tu fototeca, la cámara o la app Archivos. Los archivos se cifran con AES-256-GCM al importarlos y se guardan solo dentro del espacio aislado de la App en tu dispositivo.</li>
+      <li><strong>Face ID / Touch ID no funciona.</strong> Asegúrate en los Ajustes de iOS de que Face ID o Touch ID está activado para la App y de que el desbloqueo biométrico está activado en la App. Si sigue sin funcionar, desbloquea con tu PIN de 6 dígitos.</li>
+      <li><strong>¿Cómo activo la pantalla de bloqueo con teclado numérico o la caja fuerte secundaria?</strong> En Ajustes, activa la opción Pantalla de bloqueo con teclado numérico para usar un teclado numérico al desbloquear. Define un segundo PIN independiente para abrir una caja fuerte secundaria separada, cuyos archivos y notas se guardan por separado y se cifran con su propia clave.</li>
+      <li><strong>¿Se suben mis datos a la nube?</strong> No. La App funciona totalmente sin conexión, no requiere cuenta, no accede a la red y no recopila datos personales. Tus archivos permanecen en tu dispositivo y quedan excluidos de las copias de seguridad de iCloud.</li>
+      <li><strong>¿Cómo elimino todos los datos?</strong> Puedes restablecer la App en Ajustes para borrar todos los datos locales o simplemente desinstalar la App.</li>
+    </ul>
+    <h3>Contacto</h3>
+    <div class="contact">
+      <p><strong>Correo electrónico:</strong> 675950500@qq.com</p>
+      <p>Si la información anterior no resuelve tu consulta o tienes alguna sugerencia sobre la App, escríbenos al correo indicado arriba. Te responderemos lo antes posible.</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-ja" data-lang="ja" lang="ja" data-title="SafeTin サポート">
+    <h1>SafeTin サポート</h1>
+    <p class="intro">SafeTin は PureLifeLab が開発した完全オフライン・端末内暗号化の金庫で、写真、動画、書類、メモを端末内に安全に保管できます。</p>
+    <h3>よくある質問</h3>
+    <ul>
+      <li><strong>PIN を忘れてしまいました。どうすればよいですか？</strong> プライバシー保護のため、本アプリは 6 桁の PIN や鍵を保存せず、復元することもできません。PIN を忘れると既存のデータは復号できなくなるため、設定で本アプリをリセットして最初からやり直す必要があります。</li>
+      <li><strong>写真、動画、書類はどのように取り込みますか？</strong> メイン画面で「取り込み」をタップし、写真ライブラリ、カメラ、「ファイル」から項目を選択します。ファイルは取り込み時に AES-256-GCM で暗号化され、端末内のアプリのサンドボックスにのみ保存されます。</li>
+      <li><strong>Face ID / Touch ID が使えません。</strong> iOS の「設定」で本アプリの Face ID または Touch ID が有効になっていること、アプリ内で生体認証によるロック解除がオンになっていることを確認してください。それでも認識されない場合は、6 桁の PIN でロックを解除できます。</li>
+      <li><strong>数字キーパッドのロック画面やセカンダリ金庫を有効にするには？</strong> 「設定」で「数字キーパッドのロック画面」をオンにすると、ロック画面が数字キーパッド式になります。別のセカンダリ PIN を設定すると、専用のセカンダリ金庫を開けるようになり、その中のファイルとメモは別々に保存され、専用の鍵で暗号化されます。</li>
+      <li><strong>データはクラウドにアップロードされますか？</strong> いいえ。本アプリは完全にオフラインで動作し、アカウント不要、ネットワークにも接続せず、個人データを一切収集しません。ファイルは端末内にのみ保存され、iCloud バックアップからも除外されています。</li>
+      <li><strong>すべてのデータを削除するには？</strong> 「設定」で本アプリをリセットしてローカルデータをすべて消去するか、本アプリをアンインストールしてください。</li>
+    </ul>
+    <h3>お問い合わせ</h3>
+    <div class="contact">
+      <p><strong>メール：</strong> 675950500@qq.com</p>
+      <p>上記で問題が解決しない場合や、本アプリへのご意見がある場合は、上記のメールアドレスまでお問い合わせください。できるだけ早く返信いたします。</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-ko" data-lang="ko" lang="ko" data-title="SafeTin 지원">
+    <h1>SafeTin 지원</h1>
+    <p class="intro">SafeTin은 PureLifeLab이 개발한 완전 오프라인 기기 내 암호화 보관함으로, 사진, 동영상, 문서, 메모를 기기 안에 안전하게 보관합니다.</p>
+    <h3>자주 묻는 질문</h3>
+    <ul>
+      <li><strong>PIN을 잊어버렸습니다. 어떻게 해야 하나요?</strong> 개인정보 보호를 위해 본 앱은 6자리 PIN과 키를 저장하지 않으며 복구할 수 없습니다. PIN을 잊으면 기존 데이터를 복호화할 수 없으므로 설정에서 본 앱을 초기화한 뒤 다시 시작해야 합니다.</li>
+      <li><strong>사진, 동영상, 문서는 어떻게 가져오나요?</strong> 메인 화면에서 가져오기를 탭하고 사진 보관함, 카메라 또는 '파일' 앱에서 항목을 선택하세요. 파일은 가져올 때 AES-256-GCM으로 암호화되며 기기의 앱 샌드박스에만 저장됩니다.</li>
+      <li><strong>Face ID / Touch ID가 작동하지 않습니다.</strong> iOS 설정에서 본 앱의 Face ID 또는 Touch ID가 활성화되어 있는지, 앱 내 생체 인증 잠금 해제가 켜져 있는지 확인하세요. 그래도 인식되지 않으면 6자리 PIN으로 잠금을 해제할 수 있습니다.</li>
+      <li><strong>숫자 키패드 잠금 화면이나 보조 금고는 어떻게 켜나요?</strong> 설정에서 숫자 키패드 잠금 화면을 켜면 잠금 화면이 숫자 키패드 방식으로 바뀝니다. 별도의 보조 PIN을 설정하면 독립된 보조 금고를 열 수 있으며, 그 안의 파일과 메모는 별도로 저장되고 자체 키로 암호화됩니다.</li>
+      <li><strong>데이터가 클라우드로 업로드되나요?</strong> 아니요. 본 앱은 완전히 오프라인으로 동작하며 계정이 필요 없고 네트워크에 접속하지 않으며 개인 데이터를 수집하지 않습니다. 파일은 기기에만 저장되고 iCloud 백업에서도 제외됩니다.</li>
+      <li><strong>모든 데이터를 삭제하려면 어떻게 하나요?</strong> 설정에서 본 앱을 초기화하여 모든 로컬 데이터를 지우거나, 본 앱을 삭제하면 됩니다.</li>
+    </ul>
+    <h3>문의하기</h3>
+    <div class="contact">
+      <p><strong>이메일:</strong> 675950500@qq.com</p>
+      <p>위 내용으로 문제가 해결되지 않거나 본 앱에 대한 의견이 있으면 위 이메일 주소로 문의해 주세요. 최대한 빨리 답변드리겠습니다.</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-pt-BR" data-lang="pt-BR" lang="pt-BR" data-title="Suporte do SafeTin">
+    <h1>Suporte do SafeTin</h1>
+    <p class="intro">SafeTin é um cofre totalmente offline e criptografado no dispositivo, desenvolvido pela PureLifeLab para guardar com segurança suas fotos, vídeos, documentos e notas no seu dispositivo.</p>
+    <h3>Perguntas frequentes</h3>
+    <ul>
+      <li><strong>Esqueci meu PIN. O que posso fazer?</strong> Para proteger sua privacidade, o App não armazena seu PIN de 6 dígitos nem suas chaves e não pode recuperá-los. Se você esquecer o PIN, os dados existentes não poderão ser descriptografados; será preciso redefinir o App em Ajustes e começar de novo.</li>
+      <li><strong>Como importo fotos, vídeos e documentos?</strong> Toque em Importar na tela principal e escolha itens da Fototeca, da câmera ou do app Arquivos. Os arquivos são criptografados com AES-256-GCM na importação e armazenados apenas na área restrita do App no seu dispositivo.</li>
+      <li><strong>Face ID / Touch ID não está funcionando.</strong> Verifique em Ajustes do iOS se o Face ID ou o Touch ID está ativado para o App e se o desbloqueio biométrico está ligado no App. Se ainda não funcionar, desbloqueie com seu PIN de 6 dígitos.</li>
+      <li><strong>Como ativo a tela de bloqueio com teclado numérico ou o cofre secundário?</strong> Em Ajustes, ative a opção Tela de bloqueio com teclado numérico para usar um teclado numérico. Defina um segundo PIN separado para abrir um cofre secundário independente, cujos arquivos e notas ficam armazenados separadamente e criptografados com uma chave própria.</li>
+      <li><strong>Meus dados são enviados para a nuvem?</strong> Não. O App funciona totalmente offline, não exige conta, não acessa a rede e não coleta dados pessoais. Seus arquivos ficam no seu dispositivo e são excluídos dos backups do iCloud.</li>
+      <li><strong>Como apago todos os dados?</strong> Você pode redefinir o App em Ajustes para apagar todos os dados locais ou simplesmente desinstalar o App.</li>
+    </ul>
+    <h3>Fale conosco</h3>
+    <div class="contact">
+      <p><strong>E-mail:</strong> 675950500@qq.com</p>
+      <p>Se as informações acima não resolverem sua dúvida ou se você tiver sugestões sobre o App, entre em contato pelo e-mail indicado acima. Responderemos o mais breve possível.</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="support-ar" data-lang="ar" lang="ar" data-title="دعم SafeTin">
+    <h1>دعم SafeTin</h1>
+    <p class="intro">SafeTin هي خزنة مشفَّرة تعمل بالكامل دون اتصال وعلى جهازك، طوّرتها PureLifeLab لحفظ صورك ومقاطع الفيديو والمستندات والملاحظات بأمان على جهازك.</p>
+    <h3>الأسئلة الشائعة</h3>
+    <ul>
+      <li><strong>نسيت رمز PIN. ماذا أفعل؟</strong> حفاظًا على خصوصيتك، لا يخزّن التطبيق رمز PIN المكوّن من 6 أرقام ولا مفاتيحك، ولا يمكنه استعادتها. إذا نسيت رمز PIN، فلن تتمكن من فك تشفير البيانات الحالية؛ وستحتاج إلى إعادة تعيين التطبيق من الإعدادات والبدء من جديد.</li>
+      <li><strong>كيف أستورد الصور ومقاطع الفيديو والمستندات؟</strong> اضغط على استيراد في الشاشة الرئيسية واختر العناصر من مكتبة الصور أو الكاميرا أو تطبيق الملفات. تُشفَّر الملفات باستخدام AES-256-GCM عند الاستيراد وتُخزَّن فقط داخل الحيّز المعزول للتطبيق على جهازك.</li>
+      <li><strong>Face ID / Touch ID لا يعمل.</strong> تأكد في إعدادات iOS من تفعيل Face ID أو Touch ID لهذا التطبيق، ومن تشغيل فتح القفل بالبصمة داخل التطبيق. وإذا استمرت المشكلة، يمكنك فتح القفل باستخدام رمز PIN المكوّن من 6 أرقام.</li>
+      <li><strong>كيف أفعّل شاشة القفل بلوحة الأرقام أو الخزنة الاحتياطية؟</strong> في الإعدادات، فعّل خيار شاشة القفل بلوحة الأرقام لاستخدام لوحة أرقام عند فتح القفل. وعند تعيين رمز PIN ثانٍ منفصل، يمكنك فتح خزنة احتياطية مستقلة تُخزَّن ملفاتها وملاحظاتها بشكل منفصل وتُشفَّر بمفتاح خاص بها.</li>
+      <li><strong>هل تُرفع بياناتي إلى السحابة؟</strong> لا. يعمل التطبيق دون اتصال بالكامل، ولا يتطلب حسابًا، ولا يدخل إلى الشبكة، ولا يجمع أي بيانات شخصية. تبقى ملفاتك على جهازك ومستثناة من نسخ iCloud الاحتياطية.</li>
+      <li><strong>كيف أحذف جميع البيانات؟</strong> يمكنك إعادة تعيين التطبيق من الإعدادات لمحو جميع البيانات المحلية، أو إلغاء تثبيت التطبيق مباشرة.</li>
+    </ul>
+    <h3>تواصل معنا</h3>
+    <div class="contact">
+      <p><strong>البريد الإلكتروني:</strong> 675950500@qq.com</p>
+      <p>إذا لم تحل المعلومات أعلاه مشكلتك، أو كانت لديك أي اقتراحات حول التطبيق، فيُرجى التواصل معنا عبر عنوان البريد الإلكتروني أعلاه. سنرد في أقرب وقت ممكن.</p>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <script>
+(function () {
+  var CODES = ["zh-Hans", "en", "de", "fr", "es", "ja", "ko", "pt-BR", "ar"];
+  function norm(l) {
+    if (!l) return null;
+    l = String(l).replace("_", "-");
+    if (/^zh/i.test(l)) return "zh-Hans";
+    if (/^pt/i.test(l)) return "pt-BR";
+    if (/^ar/i.test(l)) return "ar";
+    var b = l.split("-")[0].toLowerCase();
+    if (CODES.indexOf(b) >= 0) return b;
+    return CODES.indexOf(l) >= 0 ? l : null;
+  }
+  var q = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+  var chosen = norm(q);
+  if (!chosen) {
+    var nav = norm(navigator.language) || norm((navigator.languages || [])[0]);
+    chosen = nav && CODES.indexOf(nav) >= 0 ? nav : "en";
+  }
+  var pages = document.querySelectorAll(".page");
+  for (var i = 0; i < pages.length; i++) {
+    var p = pages[i];
+    var on = p.getAttribute("data-lang") === chosen;
+    p.hidden = !on;
+    if (on && p.getAttribute("data-title")) document.title = p.getAttribute("data-title");
+  }
+  document.documentElement.lang = chosen;
+  document.documentElement.dir = chosen === "ar" ? "rtl" : "ltr";
+  var links = document.querySelectorAll(".langs a");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    var code = a.getAttribute("data-lang");
+    a.setAttribute("aria-current", code === chosen ? "true" : "false");
+    a.href = "?lang=" + encodeURIComponent(code);
+  }
+})();
+  </script>
 </body>
-
 </html>

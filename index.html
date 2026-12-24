@@ -1,51 +1,239 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>SafeTin | 本地加密保险箱</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>SafeTin | On-device encrypted vault</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
-    h1 { font-size: 2rem; margin: 1.5rem 0 0.5rem; color: #1d1d1f; text-align: center; font-weight: 600; }
-    h2 { font-size: 1.3rem; margin: 0 0 1.5rem; color: #6e6e73; text-align: center; font-weight: 400; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; max-width: 800px; margin: 0 auto; padding: 1.5rem 1.5rem 2rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
+    h1 { font-size: 1.8rem; margin: 1rem 0 1rem; color: #1d1d1f; text-align: center; font-weight: 600; }
+    h2 { font-size: 1.5rem; margin: 1.5rem 0 0.8rem; color: #1d1d1f; text-align: center; font-weight: 500; }
+    h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; color: #1d1d1f; border-inline-start: 3px solid #007aff; padding-inline-start: 0.8rem; font-weight: 600; }
     p { margin: 0.8rem 0; font-size: 1rem; }
-    ul { padding-left: 1.8rem; margin: 0.8rem 0; list-style: disc; }
-    li { margin: 0.5rem 0; font-size: 1rem; }
+    ul { padding-inline-start: 1.8rem; margin: 0.8rem 0; list-style: disc; }
+    li { margin: 0.6rem 0; font-size: 1rem; }
+    a { color: #007aff; }
+    .langs { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; justify-content: center; margin: 0 0 1rem; padding: 0 0 0.9rem; border-bottom: 1px solid #e6e6e6; }
+    .langs a { font-size: 0.92rem; text-decoration: none; }
+    .langs a[aria-current="true"] { font-weight: 600; text-decoration: underline; }
+    .page[hidden] { display: none; }
+    .intro { text-align: center; color: #6e6e73; }
     .links { margin: 2rem 0; text-align: center; }
-    .links a { display: inline-block; margin: 0.3rem 0.8rem; color: #007aff; text-decoration: none; }
+    .links a { display: inline-block; margin: 0.3rem 0.8rem; text-decoration: none; }
+    .contact { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e6e6e6; }
     .footer { font-size: 0.9rem; color: #6e6e73; text-align: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e6e6e6; }
+    strong { color: #1d1d1f; font-weight: 600; }
     @media (prefers-color-scheme: dark) {
       body { color: #f5f5f7; background-color: #1d1d1f; }
-      h1 { color: #f5f5f7; }
-      h2, .footer { color: #a1a1a6; }
-      .links a { color: #0a84ff; }
-      .footer { border-color: #38383a; }
+      h1, h3, strong { color: #f5f5f7; }
+      .intro, .footer { color: #a1a1a6; }
+      .contact, .footer, .langs { border-color: #38383a; }
+      a { color: #0a84ff; }
     }
   </style>
 </head>
-
 <body>
-  <h1>SafeTin</h1>
-  <h2>本地加密保险箱 · On-device encrypted vault</h2>
-
-  <p>SafeTin 是由 PureLifeLab 开发的完全离线的本地加密保险箱，帮你把照片、视频、文档和笔记安全地保存在设备本地。</p>
-  <p>SafeTin is a fully offline, on-device encrypted vault developed by PureLifeLab, keeping your photos, videos, documents and notes safe on your device.</p>
-
-  <ul>
-    <li>6 位数字密码 + 面容 ID / 触控 ID 双重验证</li>
-    <li>导入时即使用 AES-256 加密，仅保存在设备本地</li>
-    <li>备用保险箱、数字键盘解锁界面、截图与应用切换保护</li>
-    <li>完全离线：不联网、无广告、不收集任何个人数据</li>
-  </ul>
-
-  <div class="links">
-    <a href="privacy-policy.html">隐私政策 / Privacy Policy</a>
-    <a href="support.html">支持 / Support</a>
-    <a href="terms.html">服务条款 / Terms of Service</a>
-  </div>
-
-  <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  <nav class="langs" aria-label="Language">
+    <a href="?lang=zh-Hans" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+    <a href="?lang=en" data-lang="en" hreflang="en" lang="en">English</a>
+    <a href="?lang=de" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+    <a href="?lang=fr" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+    <a href="?lang=es" data-lang="es" hreflang="es" lang="es">Español</a>
+    <a href="?lang=ja" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+    <a href="?lang=ko" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+    <a href="?lang=pt-BR" data-lang="pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+    <a href="?lang=ar" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+  <article class="page" id="index-zh-Hans" data-lang="zh-Hans" lang="zh-Hans" data-title="SafeTin | 本地加密保险箱">
+    <h1>SafeTin</h1>
+    <h2>本地加密保险箱</h2>
+    <p class="intro">SafeTin 是由 PureLifeLab 开发的完全离线的本地加密保险箱，帮你把照片、视频、文档和笔记安全地保存在设备本地。</p>
+    <ul>
+      <li>6 位数字密码 + 面容 ID / 触控 ID 双重验证</li>
+      <li>导入时即使用 AES-256 加密，仅保存在设备本地</li>
+      <li>备用保险箱、数字键盘解锁界面、截图与应用切换保护</li>
+      <li>完全离线：不联网、无广告、不收集任何个人数据</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=zh-Hans">隐私政策</a>
+      <a href="support.html?lang=zh-Hans">支持</a>
+      <a href="terms.html?lang=zh-Hans">服务条款</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-en" data-lang="en" lang="en" data-title="SafeTin | On-device encrypted vault">
+    <h1>SafeTin</h1>
+    <h2>On-device encrypted vault</h2>
+    <p class="intro">SafeTin is a fully offline, on-device encrypted vault developed by PureLifeLab, keeping your photos, videos, documents and notes safe on your device.</p>
+    <ul>
+      <li>6-digit PIN + Face ID / Touch ID two-factor protection</li>
+      <li>AES-256 encryption on import, stored only on your device</li>
+      <li>Secondary vault, keypad lock screen, screen capture and app switcher protection</li>
+      <li>Fully offline: no network, no ads, no personal data collected</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=en">Privacy Policy</a>
+      <a href="support.html?lang=en">Support</a>
+      <a href="terms.html?lang=en">Terms of Service</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-de" data-lang="de" lang="de" data-title="SafeTin | Verschlüsselter Tresor auf dem Gerät">
+    <h1>SafeTin</h1>
+    <h2>Verschlüsselter Tresor auf dem Gerät</h2>
+    <p class="intro">SafeTin ist ein vollständig offline arbeitender, lokal verschlüsselter Tresor von PureLifeLab, mit dem Sie Fotos, Videos, Dokumente und Notizen sicher auf Ihrem Gerät aufbewahren.</p>
+    <ul>
+      <li>6-stellige PIN + Face ID / Touch ID als Zwei-Faktor-Schutz</li>
+      <li>AES-256-Verschlüsselung beim Import, Speicherung nur auf Ihrem Gerät</li>
+      <li>Zweiter Tresor, Ziffernfeld-Sperrbildschirm, Schutz vor Bildschirmaufnahmen und App-Übersicht</li>
+      <li>Vollständig offline: kein Netzwerk, keine Werbung, keine Erhebung personenbezogener Daten</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=de">Datenschutzerklärung</a>
+      <a href="support.html?lang=de">Support</a>
+      <a href="terms.html?lang=de">Nutzungsbedingungen</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-fr" data-lang="fr" lang="fr" data-title="SafeTin | Coffre chiffré sur votre appareil">
+    <h1>SafeTin</h1>
+    <h2>Coffre chiffré sur votre appareil</h2>
+    <p class="intro">SafeTin est un coffre entièrement hors ligne et chiffré sur votre appareil, développé par PureLifeLab, qui protège vos photos, vidéos, documents et notes directement sur votre appareil.</p>
+    <ul>
+      <li>Code PIN à 6 chiffres + Face ID / Touch ID : double protection</li>
+      <li>Chiffrement AES-256 dès l'import, stockage uniquement sur votre appareil</li>
+      <li>Second coffre, écran de verrouillage à pavé numérique, protection contre les captures d'écran et le sélecteur d'apps</li>
+      <li>Entièrement hors ligne : aucun réseau, aucune publicité, aucune donnée personnelle collectée</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=fr">Politique de confidentialité</a>
+      <a href="support.html?lang=fr">Assistance</a>
+      <a href="terms.html?lang=fr">Conditions d'utilisation</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-es" data-lang="es" lang="es" data-title="SafeTin | Caja fuerte cifrada en el dispositivo">
+    <h1>SafeTin</h1>
+    <h2>Caja fuerte cifrada en el dispositivo</h2>
+    <p class="intro">SafeTin es una caja fuerte totalmente sin conexión y cifrada en el dispositivo, desarrollada por PureLifeLab, que mantiene tus fotos, videos, documentos y notas a salvo en tu dispositivo.</p>
+    <ul>
+      <li>PIN de 6 dígitos + Face ID / Touch ID como doble protección</li>
+      <li>Cifrado AES-256 al importar, guardado solo en tu dispositivo</li>
+      <li>Caja fuerte secundaria, pantalla de bloqueo con teclado numérico y protección frente a capturas de pantalla y al selector de apps</li>
+      <li>Totalmente sin conexión: sin red, sin anuncios y sin recopilar datos personales</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=es">Política de privacidad</a>
+      <a href="support.html?lang=es">Soporte</a>
+      <a href="terms.html?lang=es">Términos del servicio</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-ja" data-lang="ja" lang="ja" data-title="SafeTin | 端末内の暗号化金庫">
+    <h1>SafeTin</h1>
+    <h2>端末内の暗号化金庫</h2>
+    <p class="intro">SafeTin は PureLifeLab が開発した完全オフライン・端末内暗号化の金庫です。写真、動画、書類、メモを端末内に安全に保管します。</p>
+    <ul>
+      <li>6 桁の PIN と Face ID / Touch ID による二重保護</li>
+      <li>取り込み時に AES-256 で暗号化し、端末内にのみ保存</li>
+      <li>セカンダリ金庫、数字キーパッドロック画面、スクリーンショットとアプリ切り替えの保護</li>
+      <li>完全オフライン：ネットワーク接続・広告なし、個人データの収集なし</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=ja">プライバシーポリシー</a>
+      <a href="support.html?lang=ja">サポート</a>
+      <a href="terms.html?lang=ja">利用規約</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-ko" data-lang="ko" lang="ko" data-title="SafeTin | 기기 내 암호화 보관함">
+    <h1>SafeTin</h1>
+    <h2>기기 내 암호화 보관함</h2>
+    <p class="intro">SafeTin은 PureLifeLab이 개발한 완전 오프라인 기기 내 암호화 보관함으로, 사진, 동영상, 문서, 메모를 기기 안에 안전하게 보관합니다.</p>
+    <ul>
+      <li>6자리 PIN + Face ID / Touch ID 이중 보호</li>
+      <li>가져올 때 AES-256으로 암호화하여 기기에만 저장</li>
+      <li>보조 금고, 숫자 키패드 잠금 화면, 화면 캡처 및 앱 전환기 보호</li>
+      <li>완전 오프라인: 네트워크·광고 없음, 개인 데이터 수집 없음</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=ko">개인정보 처리방침</a>
+      <a href="support.html?lang=ko">지원</a>
+      <a href="terms.html?lang=ko">서비스 약관</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-pt-BR" data-lang="pt-BR" lang="pt-BR" data-title="SafeTin | Cofre criptografado no dispositivo">
+    <h1>SafeTin</h1>
+    <h2>Cofre criptografado no dispositivo</h2>
+    <p class="intro">SafeTin é um cofre totalmente offline e criptografado no dispositivo, desenvolvido pela PureLifeLab para manter suas fotos, vídeos, documentos e notas seguros no seu dispositivo.</p>
+    <ul>
+      <li>PIN de 6 dígitos + Face ID / Touch ID como proteção em duas etapas</li>
+      <li>Criptografia AES-256 na importação, com armazenamento apenas no seu dispositivo</li>
+      <li>Cofre secundário, tela de bloqueio com teclado numérico e proteção contra capturas de tela e o seletor de apps</li>
+      <li>Totalmente offline: sem rede, sem anúncios e sem coleta de dados pessoais</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=pt-BR">Política de Privacidade</a>
+      <a href="support.html?lang=pt-BR">Suporte</a>
+      <a href="terms.html?lang=pt-BR">Termos de Serviço</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="index-ar" data-lang="ar" lang="ar" data-title="SafeTin | خزنة مشفرة على جهازك">
+    <h1>SafeTin</h1>
+    <h2>خزنة مشفرة على جهازك</h2>
+    <p class="intro">SafeTin هي خزنة مشفَّرة تعمل بالكامل دون اتصال وعلى جهازك، طوّرتها PureLifeLab للحفاظ على صورك ومقاطع الفيديو والمستندات والملاحظات آمنة على جهازك.</p>
+    <ul>
+      <li>رمز PIN من 6 أرقام + Face ID / Touch ID لحماية مزدوجة</li>
+      <li>تشفير AES-256 عند الاستيراد، وتخزين على جهازك فقط</li>
+      <li>خزنة احتياطية، وشاشة قفل بلوحة أرقام، وحماية من لقطات الشاشة ومبدّل التطبيقات</li>
+      <li>دون اتصال بالكامل: بلا شبكة، بلا إعلانات، وبلا جمع أي بيانات شخصية</li>
+    </ul>
+    <div class="links">
+      <a href="privacy-policy.html?lang=ar">سياسة الخصوصية</a>
+      <a href="support.html?lang=ar">الدعم</a>
+      <a href="terms.html?lang=ar">شروط الخدمة</a>
+    </div>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <script>
+(function () {
+  var CODES = ["zh-Hans", "en", "de", "fr", "es", "ja", "ko", "pt-BR", "ar"];
+  function norm(l) {
+    if (!l) return null;
+    l = String(l).replace("_", "-");
+    if (/^zh/i.test(l)) return "zh-Hans";
+    if (/^pt/i.test(l)) return "pt-BR";
+    if (/^ar/i.test(l)) return "ar";
+    var b = l.split("-")[0].toLowerCase();
+    if (CODES.indexOf(b) >= 0) return b;
+    return CODES.indexOf(l) >= 0 ? l : null;
+  }
+  var q = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+  var chosen = norm(q);
+  if (!chosen) {
+    var nav = norm(navigator.language) || norm((navigator.languages || [])[0]);
+    chosen = nav && CODES.indexOf(nav) >= 0 ? nav : "en";
+  }
+  var pages = document.querySelectorAll(".page");
+  for (var i = 0; i < pages.length; i++) {
+    var p = pages[i];
+    var on = p.getAttribute("data-lang") === chosen;
+    p.hidden = !on;
+    if (on && p.getAttribute("data-title")) document.title = p.getAttribute("data-title");
+  }
+  document.documentElement.lang = chosen;
+  document.documentElement.dir = chosen === "ar" ? "rtl" : "ltr";
+  var links = document.querySelectorAll(".langs a");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    var code = a.getAttribute("data-lang");
+    a.setAttribute("aria-current", code === chosen ? "true" : "false");
+    a.href = "?lang=" + encodeURIComponent(code);
+  }
+})();
+  </script>
 </body>
-
 </html>

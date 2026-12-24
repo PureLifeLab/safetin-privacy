@@ -1,174 +1,383 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
-
   <meta charset="UTF-8">
-
-  <title>SafeTin 隐私政策 | SafeTin Privacy Policy</title>
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
+  <title>SafeTin Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-
-    /* 适配iOS移动端与App Store显示规范，字体、间距符合苹果审核要求，兼容所有iOS机型 */
-
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
-
-    h1 { font-size: 1.8rem; margin: 1.5rem 0 1rem; color: #1d1d1f; text-align: center; font-weight: 600; }
-
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; max-width: 800px; margin: 0 auto; padding: 1.5rem 1.5rem 2rem; line-height: 1.7; color: #1d1d1f; -webkit-text-size-adjust: 100%; }
+    h1 { font-size: 1.8rem; margin: 1rem 0 1rem; color: #1d1d1f; text-align: center; font-weight: 600; }
     h2 { font-size: 1.5rem; margin: 1.5rem 0 0.8rem; color: #1d1d1f; text-align: center; font-weight: 500; }
-
-    h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; color: #1d1d1f; border-left: 3px solid #007aff; padding-left: 0.8rem; font-weight: 600; }
-
-    h4 { font-size: 1.1rem; margin: 0 0 0.8rem; color: #6e6e73; font-weight: normal; }
-
+    h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; color: #1d1d1f; border-inline-start: 3px solid #007aff; padding-inline-start: 0.8rem; font-weight: 600; }
     p { margin: 0.8rem 0; font-size: 1rem; }
-
-    ul { padding-left: 1.8rem; margin: 0.8rem 0; list-style: disc; }
-
+    ul { padding-inline-start: 1.8rem; margin: 0.8rem 0; list-style: disc; }
     li { margin: 0.6rem 0; font-size: 1rem; }
-
+    a { color: #007aff; }
+    .langs { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; justify-content: center; margin: 0 0 1rem; padding: 0 0 0.9rem; border-bottom: 1px solid #e6e6e6; }
+    .langs a { font-size: 0.92rem; text-decoration: none; }
+    .langs a[aria-current="true"] { font-weight: 600; text-decoration: underline; }
+    .page[hidden] { display: none; }
+    .intro { text-align: center; color: #6e6e73; }
+    .links { margin: 2rem 0; text-align: center; }
+    .links a { display: inline-block; margin: 0.3rem 0.8rem; text-decoration: none; }
     .contact { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e6e6e6; }
-
     .footer { font-size: 0.9rem; color: #6e6e73; text-align: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e6e6e6; }
-
     strong { color: #1d1d1f; font-weight: 600; }
-
-    /* 适配iOS深色模式，避免审核时显示异常 */
-
     @media (prefers-color-scheme: dark) {
-
       body { color: #f5f5f7; background-color: #1d1d1f; }
-
-      h1, h2, h3, strong { color: #f5f5f7; }
-
-      h4, .footer { color: #a1a1a6; }
-
-      .contact, .footer { border-color: #38383a; }
-
+      h1, h3, strong { color: #f5f5f7; }
+      .intro, .footer { color: #a1a1a6; }
+      .contact, .footer, .langs { border-color: #38383a; }
+      a { color: #0a84ff; }
     }
-
   </style>
-
 </head>
-
 <body>
-
-  <h1>SafeTin 隐私政策</h1>
-
-  <h2>SafeTin Privacy Policy</h2>
-
-  <p><strong>生效日期：</strong>2026年12月18日</p>
-
-  <p><strong>Effective Date:</strong> December 18, 2026</p>
-
-  <p>本隐私政策适用于 SafeTin（以下简称「本应用」），由 PureLifeLab 开发并维护。</p>
-
-  <p>This Privacy Policy applies to SafeTin (hereinafter referred to as "the App"), developed and maintained by PureLifeLab.</p>
-
-  <h3>1. 我们收集的信息</h3>
-
-  <h4>1. Information We Collect</h4>
-
-  <p>本应用是一款完全离线的本地加密保险箱，不收集任何个人数据：</p>
-
-  <p>The App is a fully offline, on-device encrypted vault and does not collect any personal data:</p>
-
-  <ul>
-
-    <li><strong>我们不收集任何个人信息：</strong>本应用无需注册账号，不收集姓名、手机号、邮箱、位置、设备标识符、使用统计或崩溃日志等任何数据。</li>
-
-    <li><strong>We collect no personal information:</strong> The App requires no account and collects no name, phone number, email address, location, device identifiers, usage statistics or crash logs.</li>
-
-    <li><strong>你的内容仅保存在本地设备：</strong>你导入或创建的照片、视频、文档和笔记，导入时即使用 AES-256-GCM 加密，仅存储在你的设备沙盒内，不会上传至任何服务器或云端，并已排除在 iCloud 备份之外。</li>
-
-    <li><strong>Your content stays on your device:</strong> Photos, videos, documents and notes you import or create are encrypted with AES-256-GCM on import and stored only within your device's app sandbox. They are never uploaded to any server or cloud, and are excluded from iCloud backups.</li>
-
-    <li><strong>无第三方服务：</strong>本应用不集成任何广告、统计分析、崩溃上报或社交分享 SDK，不进行任何形式的跟踪。</li>
-
-    <li><strong>No third-party services:</strong> The App integrates no advertising, analytics, crash-reporting or social-sharing SDKs and performs no tracking of any kind.</li>
-
-  </ul>
-
-  <h3>2. 权限说明与使用目的</h3>
-
-  <h4>2. Permissions and Purposes</h4>
-
-  <ul>
-
-    <li><strong>照片库：</strong>仅用于从相册选择要导入保险箱的照片和视频，以及将解密后的文件导出回相册。读取在设备本地完成，不会联网。</li>
-
-    <li><strong>Photo Library:</strong> Used only to pick photos and videos to import into the vault and to export decrypted files back to your library. All processing happens on-device without network access.</li>
-
-    <li><strong>相机与麦克风：</strong>仅在你主动拍摄照片或视频保存到保险箱时使用，拍摄内容直接加密保存在本地。</li>
-
-    <li><strong>Camera and Microphone:</strong> Used only when you choose to capture photos or videos into the vault. Captured content is encrypted and stored locally.</li>
-
-    <li><strong>面容 ID / 触控 ID：</strong>用于解锁本应用的本机身份验证。生物识别数据由 iOS 系统安全区域处理，本应用无法读取、存储或传输。</li>
-
-    <li><strong>Face ID / Touch ID:</strong> Used for local authentication to unlock the App. Biometric data is handled by the iOS Secure Enclave; the App cannot read, store or transmit it.</li>
-
-  </ul>
-
-  <h3>3. 信息存储与安全</h3>
-
-  <h4>3. Information Storage and Security</h4>
-
-  <p>你的所有文件与笔记均以 AES-256-GCM 加密后存储于设备本地沙盒，密钥由设备 Keychain 保护，并且相关文件已排除在 iCloud 备份之外。本应用不收集、不传输、不共享、不出售、不出租你的任何个人信息。</p>
-
-  <p>All of your files and notes are stored locally in the app sandbox encrypted with AES-256-GCM, with keys protected by the device Keychain and files excluded from iCloud backups. The App does not collect, transmit, share, sell or rent any of your personal information.</p>
-
-  <p>请牢记你的密码：出于隐私保护，本应用不保存也无法找回你的密码或密钥；卸载本应用、执行重置操作或在设置中删除文件后，相应数据将被永久删除且无法恢复。</p>
-
-  <p>Please remember your PIN: for your privacy, the App does not store your PIN or keys and cannot recover them. Uninstalling the App, resetting it, or deleting items in Settings permanently erases the corresponding data and it cannot be recovered.</p>
-
-  <h3>4. 用户权利</h3>
-
-  <h4>4. Your Rights</h4>
-
-  <ul>
-
-    <li>可随时在应用内浏览、导出或删除任意文件、笔记与文件夹。</li>
-
-    <li>You can browse, export or delete any file, note or folder within the App at any time.</li>
-
-    <li>可在设置中清除全部本地数据，或通过卸载本应用一次性删除所有数据。</li>
-
-    <li>You can erase all local data in Settings, or delete everything at once by uninstalling the App.</li>
-
-    <li>由于本应用不会将任何数据发送给开发者，我们无法访问你的数据；如需行使上述权利，直接在应用内操作即可。</li>
-
-    <li>Because the App never sends any data to the developer, we cannot access your data; to exercise these rights, simply use the controls within the App.</li>
-
-  </ul>
-
-  <h3>5. 隐私政策更新</h3>
-
-  <h4>5. Updates to the Privacy Policy</h4>
-
-  <p>我们可能根据产品迭代或法规要求更新本隐私政策。如有更新，我们会在本页面公布新版本并更新生效日期；如有重大变更，也会在应用内以显著方式提示。继续使用本应用即视为同意更新后的政策。</p>
-
-  <p>We may update this Privacy Policy due to product updates or regulatory requirements. When updated, the new version will be posted on this page with a revised effective date, and material changes will also be highlighted within the App. Continued use of the App constitutes acceptance of the revised policy.</p>
-
-  <h3>6. 联系我们</h3>
-
-  <h4>6. Contact Us</h4>
-
-  <div class="contact">
-
-    <p><strong>邮箱：</strong>675950500@qq.com</p>
-
-    <p><strong>Email:</strong> 675950500@qq.com</p>
-
+  <nav class="langs" aria-label="Language">
+    <a href="?lang=zh-Hans" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+    <a href="?lang=en" data-lang="en" hreflang="en" lang="en">English</a>
+    <a href="?lang=de" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+    <a href="?lang=fr" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+    <a href="?lang=es" data-lang="es" hreflang="es" lang="es">Español</a>
+    <a href="?lang=ja" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+    <a href="?lang=ko" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+    <a href="?lang=pt-BR" data-lang="pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+    <a href="?lang=ar" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+  <article class="page" id="privacy-policy-zh-Hans" data-lang="zh-Hans" lang="zh-Hans" data-title="SafeTin 隐私政策">
+    <h1>SafeTin 隐私政策</h1>
+    <p>生效日期：2026年12月18日</p>
+    <p>本隐私政策适用于 SafeTin（以下简称「本应用」），由 PureLifeLab 开发并维护。</p>
+    <h3>1. 我们收集的信息</h3>
+    <p>本应用是一款完全离线的本地加密保险箱，不收集任何个人数据：</p>
+    <ul>
+      <li>我们不收集任何个人信息：本应用无需注册账号，不收集姓名、手机号、邮箱、位置、设备标识符、使用统计或崩溃日志等任何数据。</li>
+      <li>你的内容仅保存在本地设备：你导入或创建的照片、视频、文档和笔记，导入时即使用 AES-256-GCM 加密，仅存储在你的设备沙盒内，不会上传至任何服务器或云端，并已排除在 iCloud 备份之外。</li>
+      <li>无第三方服务：本应用不集成任何广告、统计分析、崩溃上报或社交分享 SDK，不进行任何形式的跟踪。</li>
+    </ul>
+    <h3>2. 权限说明与使用目的</h3>
+    <ul>
+      <li>照片库：仅用于从相册选择要导入保险箱的照片和视频，以及将解密后的文件导出回相册。读取在设备本地完成，不会联网。</li>
+      <li>相机与麦克风：仅在你主动拍摄照片或视频保存到保险箱时使用，拍摄内容直接加密保存在本地。</li>
+      <li>面容 ID / 触控 ID：用于解锁本应用的本机身份验证。生物识别数据由 iOS 系统安全区域处理，本应用无法读取、存储或传输。</li>
+    </ul>
+    <h3>3. 信息存储与安全</h3>
+    <p>你的所有文件与笔记均以 AES-256-GCM 加密后存储于设备本地沙盒，密钥由设备 Keychain 保护，并且相关文件已排除在 iCloud 备份之外。本应用不收集、不传输、不共享、不出售、不出租你的任何个人信息。</p>
+    <p>请牢记你的密码：出于隐私保护，本应用不保存也无法找回你的密码或密钥；卸载本应用、执行重置操作或在设置中删除文件后，相应数据将被永久删除且无法恢复。</p>
+    <h3>4. 用户权利</h3>
+    <ul>
+      <li>可随时在应用内浏览、导出或删除任意文件、笔记与文件夹。</li>
+      <li>可在设置中清除全部本地数据，或通过卸载本应用一次性删除所有数据。</li>
+      <li>由于本应用不会将任何数据发送给开发者，我们无法访问你的数据；如需行使上述权利，直接在应用内操作即可。</li>
+    </ul>
+    <h3>5. 隐私政策更新</h3>
+    <p>我们可能根据产品迭代或法规要求更新本隐私政策。如有更新，我们会在本页面公布新版本并更新生效日期；如有重大变更，也会在应用内以显著方式提示。继续使用本应用即视为同意更新后的政策。</p>
+    <h3>6. 联系我们</h3>
+    <p>邮箱：675950500@qq.com</p>
     <p>如对本隐私政策或本应用的数据处理方式有任何疑问，可通过上述邮箱联系我们。</p>
-
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-en" data-lang="en" lang="en" data-title="SafeTin Privacy Policy">
+    <h1>SafeTin Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> December 18, 2026</p>
+    <p>This Privacy Policy applies to SafeTin (hereinafter referred to as "the App"), developed and maintained by PureLifeLab.</p>
+    <h3>1. Information We Collect</h3>
+    <p>The App is a fully offline, on-device encrypted vault and does not collect any personal data:</p>
+    <ul>
+      <li><strong>We collect no personal information:</strong> The App requires no account and collects no name, phone number, email address, location, device identifiers, usage statistics or crash logs.</li>
+      <li><strong>Your content stays on your device:</strong> Photos, videos, documents and notes you import or create are encrypted with AES-256-GCM on import and stored only within your device's app sandbox. They are never uploaded to any server or cloud, and are excluded from iCloud backups.</li>
+      <li><strong>No third-party services:</strong> The App integrates no advertising, analytics, crash-reporting or social-sharing SDKs and performs no tracking of any kind.</li>
+    </ul>
+    <h3>2. Permissions and Purposes</h3>
+    <ul>
+      <li><strong>Photo Library:</strong> Used only to pick photos and videos to import into the vault and to export decrypted files back to your library. All processing happens on-device without network access.</li>
+      <li><strong>Camera and Microphone:</strong> Used only when you choose to capture photos or videos into the vault. Captured content is encrypted and stored locally.</li>
+      <li><strong>Face ID / Touch ID:</strong> Used for local authentication to unlock the App. Biometric data is handled by the iOS Secure Enclave; the App cannot read, store or transmit it.</li>
+    </ul>
+    <h3>3. Information Storage and Security</h3>
+    <p>All of your files and notes are stored locally in the app sandbox encrypted with AES-256-GCM, with keys protected by the device Keychain and files excluded from iCloud backups. The App does not collect, transmit, share, sell or rent any of your personal information.</p>
+    <p><strong>Please remember your PIN:</strong> for your privacy, the App does not store your PIN or keys and cannot recover them. Uninstalling the App, resetting it, or deleting items in Settings permanently erases the corresponding data and it cannot be recovered.</p>
+    <h3>4. Your Rights</h3>
+    <ul>
+      <li>You can browse, export or delete any file, note or folder within the App at any time.</li>
+      <li>You can erase all local data in Settings, or delete everything at once by uninstalling the App.</li>
+      <li>Because the App never sends any data to the developer, we cannot access your data; to exercise these rights, simply use the controls within the App.</li>
+    </ul>
+    <h3>5. Updates to the Privacy Policy</h3>
+    <p>We may update this Privacy Policy due to product updates or regulatory requirements. When updated, the new version will be posted on this page with a revised effective date, and material changes will also be highlighted within the App. Continued use of the App constitutes acceptance of the revised policy.</p>
+    <h3>6. Contact Us</h3>
+    <p><strong>Email:</strong> 675950500@qq.com</p>
     <p>If you have any questions about this Privacy Policy or how the App handles data, please contact us at the email address above.</p>
-
-  </div>
-
-  <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
-
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-de" data-lang="de" lang="de" data-title="SafeTin Datenschutzerklärung">
+    <h1>SafeTin Datenschutzerklärung</h1>
+    <p><strong>Gültig ab:</strong> 18. Dezember 2026</p>
+    <p>Diese Datenschutzerklärung gilt für SafeTin (im Folgenden „die App“), entwickelt und betrieben von PureLifeLab.</p>
+    <h3>1. Informationen, die wir erheben</h3>
+    <p>Die App ist ein vollständig offline arbeitender, auf dem Gerät verschlüsselter Tresor und erhebt keine personenbezogenen Daten:</p>
+    <ul>
+      <li><strong>Wir erheben keine personenbezogenen Daten:</strong> Die App erfordert kein Konto und erhebt weder Namen, Telefonnummer, E-Mail-Adresse, Standort, Gerätekennungen, Nutzungsstatistiken noch Absturzprotokolle.</li>
+      <li><strong>Ihre Inhalte bleiben auf Ihrem Gerät:</strong> Fotos, Videos, Dokumente und Notizen, die Sie importieren oder erstellen, werden beim Import mit AES-256-GCM verschlüsselt und ausschließlich in der App-Sandbox Ihres Geräts gespeichert. Sie werden niemals auf einen Server oder in eine Cloud hochgeladen und sind von iCloud-Backups ausgeschlossen.</li>
+      <li><strong>Keine Dienste von Drittanbietern:</strong> Die App bindet keine Werbe-, Analyse-, Absturzberichts- oder Social-Sharing-SDKs ein und führt keinerlei Tracking durch.</li>
+    </ul>
+    <h3>2. Berechtigungen und Zwecke</h3>
+    <ul>
+      <li><strong>Fotomediathek:</strong> Wird ausschließlich verwendet, um Fotos und Videos zum Import in den Tresor auszuwählen und entschlüsselte Dateien zurück in Ihre Mediathek zu exportieren. Die gesamte Verarbeitung erfolgt auf dem Gerät ohne Netzwerkzugriff.</li>
+      <li><strong>Kamera und Mikrofon:</strong> Werden ausschließlich verwendet, wenn Sie sich dafür entscheiden, Fotos oder Videos in den Tresor aufzunehmen. Die aufgenommenen Inhalte werden verschlüsselt und lokal gespeichert.</li>
+      <li><strong>Face ID / Touch ID:</strong> Wird zur lokalen Authentifizierung beim Entsperren der App verwendet. Biometrische Daten werden von der iOS Secure Enclave verarbeitet; die App kann sie weder lesen noch speichern oder übertragen.</li>
+    </ul>
+    <h3>3. Speicherung und Sicherheit der Informationen</h3>
+    <p>Alle Ihre Dateien und Notizen werden lokal in der App-Sandbox mit AES-256-GCM verschlüsselt gespeichert, wobei die Schlüssel durch den Keychain des Geräts geschützt sind und die Dateien von iCloud-Backups ausgeschlossen sind. Die App erhebt, übermittelt, teilt, verkauft oder vermietet keine Ihrer personenbezogenen Daten.</p>
+    <p><strong>Bitte merken Sie sich Ihre PIN:</strong> Zum Schutz Ihrer Privatsphäre speichert die App Ihre PIN und Ihre Schlüssel nicht und kann sie nicht wiederherstellen. Das Deinstallieren der App, das Zurücksetzen der App oder das Löschen von Einträgen in den Einstellungen löscht die entsprechenden Daten dauerhaft und unwiderruflich.</p>
+    <h3>4. Ihre Rechte</h3>
+    <ul>
+      <li>Sie können jederzeit jede Datei, jede Notiz und jeden Ordner innerhalb der App durchsuchen, exportieren oder löschen.</li>
+      <li>Sie können alle lokalen Daten in den Einstellungen löschen oder alles auf einmal entfernen, indem Sie die App deinstallieren.</li>
+      <li>Da die App niemals Daten an den Entwickler übermittelt, können wir nicht auf Ihre Daten zugreifen; um diese Rechte auszuüben, nutzen Sie einfach die Bedienelemente innerhalb der App.</li>
+    </ul>
+    <h3>5. Aktualisierungen der Datenschutzerklärung</h3>
+    <p>Wir können diese Datenschutzerklärung aufgrund von Produktaktualisierungen oder regulatorischen Anforderungen aktualisieren. Bei einer Aktualisierung wird die neue Fassung auf dieser Seite mit einem überarbeiteten Gültigkeitsdatum veröffentlicht, und wesentliche Änderungen werden zusätzlich innerhalb der App hervorgehoben. Die fortgesetzte Nutzung der App gilt als Zustimmung zur überarbeiteten Fassung.</p>
+    <h3>6. Kontakt</h3>
+    <p><strong>E-Mail:</strong> 675950500@qq.com</p>
+    <p>Wenn Sie Fragen zu dieser Datenschutzerklärung oder zur Datenverarbeitung durch die App haben, kontaktieren Sie uns bitte unter der oben genannten E-Mail-Adresse.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-fr" data-lang="fr" lang="fr" data-title="Politique de confidentialité de SafeTin">
+    <h1>Politique de confidentialité de SafeTin</h1>
+    <p><strong>Date d'entrée en vigueur:</strong> 18 décembre 2026</p>
+    <p>La présente Politique de confidentialité s'applique à SafeTin (ci-après dénommée « l'App »), développée et maintenue par PureLifeLab.</p>
+    <h3>1. Informations que nous collectons</h3>
+    <p>L'App est un coffre-fort chiffré entièrement hors ligne et traité sur l'appareil, et ne collecte aucune donnée personnelle :</p>
+    <ul>
+      <li><strong>Nous ne collectons aucune information personnelle:</strong> l'App ne requiert aucun compte et ne collecte aucun nom, numéro de téléphone, adresse e-mail, localisation, identifiant d'appareil, statistique d'utilisation ni journal d'incident.</li>
+      <li><strong>Votre contenu reste sur votre appareil:</strong> les photos, vidéos, documents et notes que vous importez ou créez sont chiffrés avec AES-256-GCM dès l'import et stockés uniquement dans le bac à sable de l'application sur votre appareil. Ils ne sont jamais téléversés vers un serveur ou un cloud, et sont exclus des sauvegardes iCloud.</li>
+      <li><strong>Aucun service tiers:</strong> l'App n'intègre aucun SDK de publicité, d'analyse, de rapport d'incident ou de partage social et n'effectue aucun suivi, quelle qu'en soit la forme.</li>
+    </ul>
+    <h3>2. Autorisations et finalités</h3>
+    <ul>
+      <li><strong>Photothèque:</strong> utilisée uniquement pour sélectionner les photos et vidéos à importer dans le coffre-fort et pour exporter les fichiers déchiffrés vers votre photothèque. Tout le traitement s'effectue sur l'appareil, sans accès au réseau.</li>
+      <li><strong>Appareil photo et microphone:</strong> utilisés uniquement lorsque vous choisissez de capturer des photos ou des vidéos dans le coffre-fort. Le contenu capturé est chiffré et stocké localement.</li>
+      <li><strong>Face ID / Touch ID:</strong> utilisés pour l'authentification locale permettant de déverrouiller l'App. Les données biométriques sont traitées par le Secure Enclave d'iOS ; l'App ne peut ni les lire, ni les stocker, ni les transmettre.</li>
+    </ul>
+    <h3>3. Stockage et sécurité des informations</h3>
+    <p>Tous vos fichiers et notes sont stockés localement dans le bac à sable de l'application, chiffrés avec AES-256-GCM, les clés étant protégées par le Keychain de l'appareil et les fichiers étant exclus des sauvegardes iCloud. L'App ne collecte, ne transmet, ne partage, ne vend ni ne loue aucune de vos informations personnelles.</p>
+    <p><strong>Veuillez mémoriser votre code PIN:</strong> pour préserver votre vie privée, l'App ne stocke ni votre code PIN ni vos clés et ne peut les récupérer. La désinstallation de l'App, sa réinitialisation ou la suppression d'éléments dans les Réglages efface définitivement les données correspondantes, sans possibilité de récupération.</p>
+    <h3>4. Vos droits</h3>
+    <ul>
+      <li>Vous pouvez à tout moment parcourir, exporter ou supprimer tout fichier, note ou dossier au sein de l'App.</li>
+      <li>Vous pouvez effacer toutes les données locales dans les Réglages, ou supprimer l'ensemble des données en une seule fois en désinstallant l'App.</li>
+      <li>Étant donné que l'App ne transmet aucune donnée au développeur, nous ne pouvons accéder à vos données ; pour exercer ces droits, il vous suffit d'utiliser les commandes proposées dans l'App.</li>
+    </ul>
+    <h3>5. Mises à jour de la Politique de confidentialité</h3>
+    <p>Nous pouvons mettre à jour la présente Politique de confidentialité en raison d'évolutions du produit ou d'exigences réglementaires. En cas de mise à jour, la nouvelle version sera publiée sur cette page avec une date d'entrée en vigueur révisée, et les modifications importantes seront également signalées dans l'App. La poursuite de l'utilisation de l'App vaut acceptation de la politique révisée.</p>
+    <h3>6. Nous contacter</h3>
+    <p><strong>E-mail:</strong> 675950500@qq.com</p>
+    <p>Pour toute question concernant la présente Politique de confidentialité ou la manière dont l'App traite les données, veuillez nous contacter à l'adresse e-mail indiquée ci-dessus.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-es" data-lang="es" lang="es" data-title="Política de privacidad de SafeTin">
+    <h1>Política de privacidad de SafeTin</h1>
+    <p><strong>Fecha de entrada en vigor:</strong> 18 de diciembre de 2026</p>
+    <p>La presente Política de privacidad se aplica a SafeTin (en adelante, «la App»), desarrollada y mantenida por PureLifeLab.</p>
+    <h3>1. Información que recopilamos</h3>
+    <p>La App es una bóveda cifrada que funciona completamente offline y en el propio dispositivo, y no recopila ningún dato personal:</p>
+    <ul>
+      <li><strong>No recopilamos información personal:</strong> La App no requiere ninguna cuenta y no recopila nombre, número de teléfono, dirección de correo electrónico, ubicación, identificadores del dispositivo, estadísticas de uso ni registros de fallos.</li>
+      <li><strong>Tu contenido permanece en tu dispositivo:</strong> Las fotos, los videos, los documentos y las notas que importas o creas se cifran con AES-256-GCM en el momento de la importación y se almacenan únicamente en el sandbox de la App de tu dispositivo. Nunca se suben a ningún servidor ni a la nube, y quedan excluidos de las copias de seguridad de iCloud.</li>
+      <li><strong>Sin servicios de terceros:</strong> La App no integra ningún SDK de publicidad, analítica, informes de fallos o uso compartido en redes sociales y no realiza ningún tipo de seguimiento.</li>
+    </ul>
+    <h3>2. Permisos y finalidades</h3>
+    <ul>
+      <li><strong>Fototeca:</strong> Se utiliza únicamente para seleccionar las fotos y los videos que se van a importar a la bóveda y para exportar archivos descifrados de vuelta a tu fototeca. Todo el procesamiento se realiza en el dispositivo, sin acceso a la red.</li>
+      <li><strong>Cámara y micrófono:</strong> Se utilizan únicamente cuando eliges capturar fotos o videos e incorporarlos a la bóveda. El contenido capturado se cifra y se almacena localmente.</li>
+      <li><strong>Face ID / Touch ID:</strong> Se utiliza para la autenticación local que desbloquea la App. Los datos biométricos los gestiona el Secure Enclave de iOS; la App no puede leerlos, almacenarlos ni transmitirlos.</li>
+    </ul>
+    <h3>3. Almacenamiento y seguridad de la información</h3>
+    <p>Todos tus archivos y notas se almacenan localmente en el sandbox de la App cifrados con AES-256-GCM, con las claves protegidas por el Keychain del dispositivo y con los archivos excluidos de las copias de seguridad de iCloud. La App no recopila, transmite, comparte, vende ni alquila ninguno de tus datos personales.</p>
+    <p><strong>Recuerda tu PIN:</strong> por tu privacidad, la App no almacena tu PIN ni tus claves y no puede recuperarlos. Desinstalar la App, restablecerla o eliminar elementos en Ajustes borra de forma permanente los datos correspondientes, que no se pueden recuperar.</p>
+    <h3>4. Tus derechos</h3>
+    <ul>
+      <li>Puedes explorar, exportar o eliminar cualquier archivo, nota o carpeta dentro de la App en cualquier momento.</li>
+      <li>Puedes borrar todos los datos locales en Ajustes o eliminar todo a la vez desinstalando la App.</li>
+      <li>Dado que la App nunca envía ningún dato al desarrollador, no podemos acceder a tus datos; para ejercer estos derechos, basta con utilizar los controles que hay dentro de la App.</li>
+    </ul>
+    <h3>5. Cambios en la Política de privacidad</h3>
+    <p>Podemos actualizar la presente Política de privacidad debido a actualizaciones del producto o a requisitos normativos. Cuando la actualicemos, la nueva versión se publicará en esta página con una fecha de entrada en vigor revisada, y los cambios materiales se destacarán también dentro de la App. El uso continuado de la App implica la aceptación de la política revisada.</p>
+    <h3>6. Contacto</h3>
+    <p><strong>Correo electrónico:</strong> 675950500@qq.com</p>
+    <p>Si tienes alguna pregunta sobre esta Política de privacidad o sobre cómo la App trata los datos, escríbenos a la dirección de correo electrónico anterior.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-ja" data-lang="ja" lang="ja" data-title="SafeTin プライバシーポリシー">
+    <h1>SafeTin プライバシーポリシー</h1>
+    <p>発効日：2026年12月18日</p>
+    <p>本プライバシーポリシーは、PureLifeLab が開発・保守する SafeTin（以下「本アプリ」といいます）に適用されます。</p>
+    <h3>1. 当社が収集する情報</h3>
+    <p>本アプリは完全にオフラインで動作する端末内暗号化保管庫であり、いかなる個人データも収集しません：</p>
+    <ul>
+      <li>当社は個人情報を一切収集しません：本アプリはアカウント登録を必要とせず、氏名、電話番号、メールアドレス、位置情報、端末識別子、利用統計、クラッシュログのいずれも収集しません。</li>
+      <li>お客様のコンテンツは端末内にのみ保存されます：お客様がインポートまたは作成した写真、動画、書類、メモは、インポート時に AES-256-GCM で暗号化され、お客様の端末のアプリサンドボックス内にのみ保存されます。いかなるサーバーやクラウドにもアップロードされず、iCloud バックアップからも除外されます。</li>
+      <li>第三者サービスはありません：本アプリは広告、分析、クラッシュレポート、ソーシャル共有のいずれの SDK も組み込んでおらず、いかなる種類のトラッキングも行いません。</li>
+    </ul>
+    <h3>2. 権限とその利用目的</h3>
+    <ul>
+      <li>写真ライブラリ：保管庫にインポートする写真や動画を選択するため、および復号したファイルを写真ライブラリへ書き出すためにのみ使用されます。処理はすべて端末内で行われ、ネットワークアクセスは発生しません。</li>
+      <li>カメラとマイク：お客様が自ら写真や動画を撮影して保管庫に保存することを選択した場合にのみ使用されます。撮影されたコンテンツは暗号化され、端末内に保存されます。</li>
+      <li>Face ID / Touch ID：本アプリのロックを解除するための端末内認証に使用されます。生体認証データは iOS の Secure Enclave によって処理され、本アプリはこれを読み取り、保存、送信することができません。</li>
+    </ul>
+    <h3>3. 情報の保存とセキュリティ</h3>
+    <p>お客様のすべてのファイルとメモは、AES-256-GCM で暗号化されて端末内のアプリサンドボックスに保存され、鍵は端末のキーチェーンによって保護され、当該ファイルは iCloud バックアップから除外されます。本アプリはお客様の個人情報を収集、送信、共有、販売、賃貸することは一切ありません。</p>
+    <p>PIN は必ず記憶しておいてください：プライバシー保護のため、本アプリはお客様の PIN や鍵を保存せず、復元することもできません。本アプリのアンインストール、リセット、または設定内の項目の削除を行うと、対応するデータは完全に消去され、復元することができません。</p>
+    <h3>4. お客様の権利</h3>
+    <ul>
+      <li>お客様は、本アプリ内の任意のファイル、メモ、フォルダーをいつでも閲覧、エクスポート、または削除することができます。</li>
+      <li>お客様は、設定内でローカルデータをすべて消去することも、本アプリをアンインストールしてすべてのデータを一括で削除することもできます。</li>
+      <li>本アプリは開発者にいかなるデータも送信しないため、当社はお客様のデータにアクセスすることができません。これらの権利を行使する場合は、本アプリ内の操作機能をそのままご利用ください。</li>
+    </ul>
+    <h3>5. プライバシーポリシーの改定</h3>
+    <p>当社は、製品のアップデートまたは規制上の要請により、本プライバシーポリシーを改定することがあります。改定された場合は、本ページに新しいバージョンを発効日の変更とともに掲載し、重要な変更については本アプリ内でも明示します。本アプリの継続的なご利用は、改定後のポリシーに同意されたものとみなされます。</p>
+    <h3>6. お問い合わせ</h3>
+    <p>メール：675950500@qq.com</p>
+    <p>本プライバシーポリシーや本アプリによるデータの取り扱いについてご不明な点がある場合は、上記のメールアドレスまでお問い合わせください。</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-ko" data-lang="ko" lang="ko" data-title="SafeTin 개인정보 처리방침">
+    <h1>SafeTin 개인정보 처리방침</h1>
+    <p><strong>시행일:</strong> 2026년 12월 18일</p>
+    <p>본 개인정보 처리방침은 PureLifeLab이 개발하고 유지 관리하는 SafeTin(이하 "본 앱")에 적용됩니다.</p>
+    <h3>1. 당사가 수집하는 정보</h3>
+    <p>본 앱은 완전히 오프라인으로 동작하는 기기 내 암호화 금고로서, 어떠한 개인 데이터도 수집하지 않습니다:</p>
+    <ul>
+      <li><strong>당사는 어떠한 개인 정보도 수집하지 않습니다:</strong> 본 앱은 계정이 필요하지 않으며, 이름, 전화번호, 이메일 주소, 위치, 기기 식별자, 사용 통계 또는 충돌 로그를 수집하지 않습니다.</li>
+      <li><strong>귀하의 콘텐츠는 기기에만 보관됩니다:</strong> 귀하가 가져오거나 생성한 사진, 동영상, 문서 및 메모는 가져오는 시점에 AES-256-GCM으로 암호화되어 귀하 기기의 앱 샌드박스 내에만 저장됩니다. 어떠한 서버나 클라우드에도 업로드되지 않으며, iCloud 백업에서도 제외됩니다.</li>
+      <li><strong>제3자 서비스 없음:</strong> 본 앱은 광고, 분석, 충돌 보고 또는 소셜 공유 SDK를 통합하지 않으며 어떠한 형태의 추적도 수행하지 않습니다.</li>
+    </ul>
+    <h3>2. 권한 및 사용 목적</h3>
+    <ul>
+      <li><strong>사진 보관함:</strong> 금고로 가져올 사진과 동영상을 선택하고, 복호화된 파일을 다시 사진 보관함으로 내보내는 용도로만 사용됩니다. 모든 처리는 네트워크 접근 없이 기기 내에서 이루어집니다.</li>
+      <li><strong>카메라 및 마이크:</strong> 귀하가 사진이나 동영상을 촬영하여 금고에 저장하기로 선택한 경우에만 사용됩니다. 촬영된 콘텐츠는 암호화되어 로컬에 저장됩니다.</li>
+      <li><strong>Face ID / Touch ID:</strong> 본 앱의 잠금을 해제하기 위한 로컬 인증에 사용됩니다. 생체 인식 데이터는 iOS Secure Enclave에서 처리되며, 본 앱은 이를 읽거나 저장하거나 전송할 수 없습니다.</li>
+    </ul>
+    <h3>3. 정보 저장 및 보안</h3>
+    <p>귀하의 모든 파일과 메모는 AES-256-GCM으로 암호화되어 앱 샌드박스 내에 로컬로 저장되며, 키는 기기의 키체인(Keychain)으로 보호되고 파일은 iCloud 백업에서 제외됩니다. 본 앱은 귀하의 어떠한 개인 정보도 수집, 전송, 공유, 판매 또는 임대하지 않습니다.</p>
+    <p><strong>PIN을 반드시 기억하시기 바랍니다:</strong> 개인정보 보호를 위해 본 앱은 귀하의 PIN이나 키를 저장하지 않으며 이를 복구할 수 없습니다. 본 앱을 삭제하거나, 초기화하거나, 설정에서 항목을 삭제하는 경우 해당 데이터는 영구적으로 삭제되며 복구할 수 없습니다.</p>
+    <h3>4. 귀하의 권리</h3>
+    <ul>
+      <li>언제든지 본 앱 내에서 파일, 메모 또는 폴더를 열람, 내보내기 또는 삭제할 수 있습니다.</li>
+      <li>설정에서 모든 로컬 데이터를 삭제하거나, 본 앱을 삭제하여 모든 데이터를 한 번에 삭제할 수 있습니다.</li>
+      <li>본 앱은 어떠한 데이터도 개발자에게 전송하지 않으므로 당사는 귀하의 데이터에 접근할 수 없습니다. 이러한 권리를 행사하시려면 본 앱 내의 제어 기능을 사용하시면 됩니다.</li>
+    </ul>
+    <h3>5. 개인정보 처리방침의 변경</h3>
+    <p>당사는 제품 업데이트 또는 규제 요구사항에 따라 본 개인정보 처리방침을 개정할 수 있습니다. 개정 시 개정된 시행일과 함께 새 버전을 본 페이지에 게시하며, 중대한 변경 사항은 본 앱 내에서도 강조하여 안내합니다. 본 앱을 계속 사용하는 것은 개정된 방침에 동의하는 것으로 간주됩니다.</p>
+    <h3>6. 문의하기</h3>
+    <p><strong>이메일:</strong> 675950500@qq.com</p>
+    <p>본 개인정보 처리방침이나 본 앱의 데이터 처리 방식에 관해 문의 사항이 있으시면 위 이메일 주소로 연락해 주시기 바랍니다.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-pt-BR" data-lang="pt-BR" lang="pt-BR" data-title="Política de Privacidade do SafeTin">
+    <h1>Política de Privacidade do SafeTin</h1>
+    <p><strong>Data de vigência:</strong> 18 de dezembro de 2026</p>
+    <p>Esta Política de Privacidade aplica-se ao SafeTin (doravante referido como "o App"), desenvolvido e mantido pela PureLifeLab.</p>
+    <h3>1. Informações que Coletamos</h3>
+    <p>O App é um cofre criptografado totalmente offline, executado no próprio dispositivo, e não coleta nenhum dado pessoal:</p>
+    <ul>
+      <li><strong>Não coletamos nenhuma informação pessoal:</strong> o App não exige conta e não coleta nome, número de telefone, endereço de e-mail, localização, identificadores de dispositivo, estatísticas de uso ou registros de falhas.</li>
+      <li><strong>Seu conteúdo permanece no seu dispositivo:</strong> fotos, vídeos, documentos e notas que você importa ou cria são criptografados com AES-256-GCM no momento da importação e armazenados apenas no sandbox do app do seu dispositivo. Eles nunca são enviados a nenhum servidor ou nuvem e estão excluídos dos backups do iCloud.</li>
+      <li><strong>Nenhum serviço de terceiros:</strong> o App não integra nenhum SDK de publicidade, análise, relatório de falhas ou compartilhamento social e não realiza rastreamento de nenhum tipo.</li>
+    </ul>
+    <h3>2. Permissões e Finalidades</h3>
+    <ul>
+      <li><strong>Fototeca:</strong> usada apenas para selecionar fotos e vídeos a serem importados para o cofre e para exportar arquivos descriptografados de volta para a sua fototeca. Todo o processamento ocorre no dispositivo, sem acesso à rede.</li>
+      <li><strong>Câmera e microfone:</strong> usados apenas quando você opta por capturar fotos ou vídeos para o cofre. O conteúdo capturado é criptografado e armazenado localmente.</li>
+      <li><strong>Face ID / Touch ID:</strong> usados para autenticação local para desbloquear o App. Os dados biométricos são tratados pelo Secure Enclave do iOS; o App não pode lê-los, armazená-los ou transmiti-los.</li>
+    </ul>
+    <h3>3. Armazenamento e Segurança das Informações</h3>
+    <p>Todos os seus arquivos e notas são armazenados localmente no sandbox do app, criptografados com AES-256-GCM, com as chaves protegidas pelo Keychain do dispositivo e os arquivos excluídos dos backups do iCloud. O App não coleta, transmite, compartilha, vende nem aluga nenhuma de suas informações pessoais.</p>
+    <p><strong>Lembre-se do seu PIN:</strong> para sua privacidade, o App não armazena seu PIN nem suas chaves e não pode recuperá-los. Desinstalar o App, redefini-lo ou excluir itens em Ajustes apaga permanentemente os dados correspondentes, e eles não podem ser recuperados.</p>
+    <h3>4. Seus Direitos</h3>
+    <ul>
+      <li>Você pode navegar, exportar ou excluir qualquer arquivo, nota ou pasta dentro do App a qualquer momento.</li>
+      <li>Você pode apagar todos os dados locais em Ajustes ou excluir tudo de uma só vez desinstalando o App.</li>
+      <li>Como o App nunca envia dados ao desenvolvedor, não temos acesso aos seus dados; para exercer esses direitos, basta usar os controles dentro do App.</li>
+    </ul>
+    <h3>5. Atualizações desta Política de Privacidade</h3>
+    <p>Podemos atualizar esta Política de Privacidade em razão de atualizações do produto ou de exigências regulatórias. Quando atualizada, a nova versão será publicada nesta página com uma data de vigência revisada, e alterações relevantes também serão destacadas dentro do App. O uso continuado do App constitui aceitação da política revisada.</p>
+    <h3>6. Fale Conosco</h3>
+    <p><strong>E-mail:</strong> 675950500@qq.com</p>
+    <p>Se você tiver alguma dúvida sobre esta Política de Privacidade ou sobre como o App trata os dados, entre em contato conosco pelo endereço de e-mail acima.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <article class="page" id="privacy-policy-ar" data-lang="ar" lang="ar" data-title="سياسة الخصوصية لتطبيق SafeTin">
+    <h1>سياسة الخصوصية لتطبيق SafeTin</h1>
+    <p><strong>تاريخ السريان:</strong> 18 ديسمبر 2026</p>
+    <p>تنطبق سياسة الخصوصية هذه على تطبيق SafeTin (المشار إليه فيما يلي باسم "التطبيق")، الذي طورته وتتولى صيانته PureLifeLab.</p>
+    <h3>1. المعلومات التي نجمعها</h3>
+    <p>التطبيق عبارة عن خزنة مشفَّرة تعمل بالكامل دون اتصال وعلى الجهاز نفسه، ولا يجمع أي بيانات شخصية:</p>
+    <ul>
+      <li><strong>نحن لا نجمع أي معلومات شخصية:</strong> لا يتطلب التطبيق أي حساب، ولا يجمع أي اسم أو رقم هاتف أو عنوان بريد إلكتروني أو موقع أو معرّفات جهاز أو إحصاءات استخدام أو سجلات أعطال.</li>
+      <li><strong>محتواك يبقى على جهازك:</strong> تُشفَّر الصور ومقاطع الفيديو والمستندات والملاحظات التي تستوردها أو تنشئها باستخدام AES-256-GCM عند الاستيراد، وتُخزَّن فقط داخل الحيّز المعزول الخاص بالتطبيق على جهازك. ولا تُرفع أبدًا إلى أي خادم أو سحابة، وهي مستثناة من نسخ iCloud الاحتياطية.</li>
+      <li><strong>لا خدمات لأطراف ثالثة:</strong> لا يدمج التطبيق أي أدوات تطوير للإعلانات أو التحليلات أو الإبلاغ عن الأعطال أو المشاركة الاجتماعية، ولا يقوم بأي نوع من التتبّع.</li>
+    </ul>
+    <h3>2. الأذونات وأغراض استخدامها</h3>
+    <ul>
+      <li><strong>مكتبة الصور:</strong> تُستخدم فقط لاختيار الصور ومقاطع الفيديو لاستيرادها إلى الخزنة، ولتصدير الملفات التي أُزيل تشفيرها إلى مكتبتك. وتتم جميع عمليات المعالجة على الجهاز دون الوصول إلى الشبكة.</li>
+      <li><strong>الكاميرا والميكروفون:</strong> يُستخدمان فقط عندما تختار التقاط صور أو مقاطع فيديو إلى الخزنة. ويُشفَّر المحتوى الملتقَط ويُخزَّن محليًا.</li>
+      <li><strong>Face ID / Touch ID:</strong> يُستخدم للمصادقة المحلية لفتح التطبيق. وتُعالَج البيانات البيومترية بواسطة Secure Enclave في iOS؛ ولا يستطيع التطبيق قراءتها أو تخزينها أو نقلها.</li>
+    </ul>
+    <h3>3. تخزين المعلومات وأمنها</h3>
+    <p>تُخزَّن جميع ملفاتك وملاحظاتك محليًا في الحيّز المعزول الخاص بالتطبيق مشفَّرةً باستخدام AES-256-GCM، مع مفاتيح محميّة بواسطة سلسلة مفاتيح Keychain على الجهاز، وملفات مستثناة من نسخ iCloud الاحتياطية. ولا يجمع التطبيق أيًّا من معلوماتك الشخصية ولا ينقلها ولا يشاركها ولا يبيعها ولا يؤجّرها.</p>
+    <p><strong>يُرجى تذكّر رمز PIN الخاص بك:</strong> حفاظًا على خصوصيتك، لا يخزّن التطبيق رمز PIN الخاص بك ولا مفاتيحك، ولا يمكنه استعادتها. ويؤدي إلغاء تثبيت التطبيق أو إعادة تعيينه أو حذف العناصر من الإعدادات إلى محو البيانات المقابلة نهائيًا، ولا يمكن استعادتها.</p>
+    <h3>4. حقوقك</h3>
+    <ul>
+      <li>يمكنك استعراض أي ملف أو ملاحظة أو مجلد داخل التطبيق أو تصديره أو حذفه في أي وقت.</li>
+      <li>يمكنك محو جميع البيانات المحلية من الإعدادات، أو حذف كل شيء دفعة واحدة عن طريق إلغاء تثبيت التطبيق.</li>
+      <li>نظرًا لأن التطبيق لا يرسل أي بيانات إلى المطوّر مطلقًا، فإننا لا نستطيع الوصول إلى بياناتك؛ ولممارسة هذه الحقوق، ما عليك سوى استخدام عناصر التحكّم الموجودة داخل التطبيق.</li>
+    </ul>
+    <h3>5. تحديثات سياسة الخصوصية</h3>
+    <p>قد نقوم بتحديث سياسة الخصوصية هذه بسبب تحديثات المنتج أو المتطلبات التنظيمية. وعند التحديث، تُنشر النسخة الجديدة على هذه الصفحة مع تاريخ سريان منقَّح، كما تُبرَز التغييرات الجوهرية داخل التطبيق. ويُعدّ استمرارك في استخدام التطبيق موافقةً على السياسة المنقَّحة.</p>
+    <h3>6. اتصل بنا</h3>
+    <p><strong>البريد الإلكتروني:</strong> 675950500@qq.com</p>
+    <p>إذا كانت لديك أي أسئلة حول سياسة الخصوصية هذه أو حول كيفية تعامل التطبيق مع البيانات، يُرجى التواصل معنا عبر عنوان البريد الإلكتروني أعلاه.</p>
+    <p class="footer">© 2026 PureLifeLab. All rights reserved.</p>
+  </article>
+  <script>
+(function () {
+  var CODES = ["zh-Hans", "en", "de", "fr", "es", "ja", "ko", "pt-BR", "ar"];
+  function norm(l) {
+    if (!l) return null;
+    l = String(l).replace("_", "-");
+    if (/^zh/i.test(l)) return "zh-Hans";
+    if (/^pt/i.test(l)) return "pt-BR";
+    if (/^ar/i.test(l)) return "ar";
+    var b = l.split("-")[0].toLowerCase();
+    if (CODES.indexOf(b) >= 0) return b;
+    return CODES.indexOf(l) >= 0 ? l : null;
+  }
+  var q = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+  var chosen = norm(q);
+  if (!chosen) {
+    var nav = norm(navigator.language) || norm((navigator.languages || [])[0]);
+    chosen = nav && CODES.indexOf(nav) >= 0 ? nav : "en";
+  }
+  var pages = document.querySelectorAll(".page");
+  for (var i = 0; i < pages.length; i++) {
+    var p = pages[i];
+    var on = p.getAttribute("data-lang") === chosen;
+    p.hidden = !on;
+    if (on && p.getAttribute("data-title")) document.title = p.getAttribute("data-title");
+  }
+  document.documentElement.lang = chosen;
+  document.documentElement.dir = chosen === "ar" ? "rtl" : "ltr";
+  var links = document.querySelectorAll(".langs a");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    var code = a.getAttribute("data-lang");
+    a.setAttribute("aria-current", code === chosen ? "true" : "false");
+    a.href = "?lang=" + encodeURIComponent(code);
+  }
+})();
+  </script>
 </body>
-
 </html>
